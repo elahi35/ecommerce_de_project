@@ -1,0 +1,51 @@
+product_id,product_name,category,brand,price,stock_qty,weight_kg,is_active,price_currency,discount_pct
+1,Future-proofed mission-critical implementation,Electronics,"Anderson, Esparza and Kennedy",2048.5,705,11.92,1,INR,5.0
+2,Visionary national portal,Books,"Mcgrath, Fox and Ruiz",3537.71,719,17.21,1,inr,10.0
+3,Reverse-engineered global architecture,Beauty,Steele and Sons,2953.05,823,18.68,0,INR,20.0
+4,Networked systematic migration,Clothing,Roth LLC,3241.7,930,5.39,1,INR,0.0
+5,Function-based local collaboration,Clothing,Murray Group,3965.22,609,15.0,1,,0.0
+6,Re-contextualized client-server parallelism,Home,Petty-Navarro,3446.5,716,8.11,1,,15.0
+7,Sharable client-driven attitude,Electronics,Long-Robinson,2994.2,910,8.7,1,Inr,0.0
+8,Compatible explicit budgetary management,Electronics,Brown-Garza,1152.33,690,16.74,1,Inr,20.0
+9,Grass-roots dedicated database,Electronics,"Hamilton, Walker and Harrison",3817.91,179,9.46,0,Inr,5.0
+10,Enterprise-wide asymmetric instruction set,Sports,"Adkins, Parrish and Gutierrez",2185.07,833,9.89,1,,10.0
+11,Profound context-sensitive superstructure,Home,"Hinton, Terry and Brennan",1673.21,686,2.18,1,Inr,15.0
+12,Ergonomic 6thgeneration encryption,Beauty,Rogers and Sons,2482.39,678,18.91,1,,0.0
+13,Progressive fault-tolerant orchestration,Books,Atkins PLC,1269.47,118,19.41,0,INR,
+14,Object-based tangible protocol,Sports,"Wilson, Rice and Gregory",2315.26,55,3.83,1,,
+15,Grass-roots interactive workforce,Home,Perry LLC,3802.35,208,5.41,1,Inr,15.0
+16,User-centric multimedia frame,Beauty,Green PLC,2428.71,29,19.47,1,inr,10.0
+17,Customer-focused uniform Graphical User Interface,Sports,Patton-Stark,78.24,417,1.95,1,,0.0
+18,Seamless neutral encoding,Beauty,Gutierrez Inc,4162.39,510,18.66,1,Inr,15.0
+19,Innovative needs-based functionalities,Home,Rice-Ball,4901.42,249,9.19,1,,5.0
+20,Future-proofed transitional function,Sports,"Mejia, Frye and Scott",2546.12,900,2.82,1,Inr,-5.0
+21,Automated multi-tasking success,Home,"Scott, Sparks and Johnson",1705.98,806,10.2,1,Inr,
+22,Function-based exuding orchestration,Books,"Martinez, Henson and Miller",4189.0,593,19.98,0,inr,15.0
+23,Fully-configurable regional moratorium,Sports,Hurley LLC,2426.86,340,11.08,0,,10.0
+24,Multi-channeled holistic collaboration,Clothing,Lopez-Kline,4904.07,244,11.48,1,,0.0
+25,User-centric grid-enabled capability,Books,"Deleon, Mcintyre and Marshall",3726.08,722,18.28,0,,
+26,Team-oriented user-facing synergy,Beauty,Olsen-Johnson,4904.28,507,19.3,1,Inr,-5.0
+27,Enterprise-wide leadingedge access,Electronics,Lawrence-Schwartz,4372.21,450,2.08,0,INR,
+28,Customizable tertiary leverage,Clothing,Rangel LLC,2055.79,670,19.4,1,,-5.0
+29,Multi-layered asynchronous core,Books,Jackson PLC,1699.42,709,8.01,1,Inr,-5.0
+30,Exclusive secondary intranet,Beauty,Flores PLC,4298.12,389,19.09,0,INR,20.0
+31,Customer-focused heuristic secured line,Electronics,"Stuart, Jennings and Lee",1181.5,700,18.43,1,INR,15.0
+32,Grass-roots content-based flexibility,Electronics,Oliver and Sons,3804.24,720,17.46,0,inr,
+33,Exclusive exuding analyzer,Books,Burke-Gonzales,4518.09,47,6.56,1,Inr,10.0
+34,Polarized human-resource matrices,Books,Woods-Wu,2159.13,250,10.67,1,inr,5.0
+35,Programmable global productivity,Electronics,"Hicks, Reynolds and Payne",3051.36,391,12.43,1,,20.0
+36,Front-line 5thgeneration intranet,Clothing,"Ramos, Hardin and Davis",1168.62,653,5.15,1,INR,-5.0
+37,Visionary user-facing ability,Home,Taylor-Fisher,4507.04,693,10.98,1,,10.0
+38,Monitored methodical ability,Sports,Davidson and Sons,1502.78,985,8.54,1,,-5.0
+39,Pre-emptive intermediate initiative,Books,Trevino Inc,1004.09,393,17.08,1,inr,15.0
+40,Reactive grid-enabled array,Sports,Vang LLC,1801.21,302,19.85,1,INR,-5.0
+41,Cross-group value-added matrices,Beauty,Martinez and Sons,1985.07,8,11.36,1,,-5.0
+42,Robust well-modulated analyzer,Books,"Mckay, Butler and Mullen",3880.95,235,12.18,1,inr,
+43,Re-engineered hybrid orchestration,Clothing,Little-Castro,3108.25,694,15.14,1,INR,
+44,Proactive holistic Local Area Network,Beauty,"Rodriguez, Scott and Conner",206.72,807,8.87,1,inr,0.0
+45,Ameliorated full-range initiative,Books,"Avila, Villarreal and Page",1640.33,425,3.6,1,Inr,20.0
+46,Focused uniform monitoring,Sports,Novak-Burton,4568.3,850,3.37,0,Inr,
+47,Focused fresh-thinking portal,Books,Fisher Group,4023.12,479,19.26,1,inr,-5.0
+48,Synergistic heuristic application,Beauty,"Mcdaniel, Hall and Hahn",3623.84,406,19.35,1,INR,-5.0
+49,Team-oriented solution-oriented access,Home,"Horn, Ware and Lane",79.45,549,2.56,1,Inr,20.0
+50,Realigned coherent capacity,Home,"Williams, Gonzales and Schultz",4113.86,962,7.49,1,,0.0

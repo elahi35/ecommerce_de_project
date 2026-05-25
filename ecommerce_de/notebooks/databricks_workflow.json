@@ -1,0 +1,71 @@
+{
+  "_comment": "Databricks Workflow configuration",
+  "_comment2": "In Databricks UI: Workflows -> Create Job -> paste this structure",
+
+  "name": "ecommerce_daily_pipeline",
+  "schedule": {
+    "quartz_cron_expression": "0 0 1 * * ?",
+    "timezone_id": "Asia/Kolkata",
+    "_comment": "Runs every day at 1:00 AM IST"
+  },
+  "email_notifications": {
+    "on_failure": ["your-email@company.com"],
+    "on_success": []
+  },
+  "tasks": [
+    {
+      "task_key": "bronze_load",
+      "description": "Load raw CSV files from ADLS Gen2 to Bronze Delta tables",
+      "notebook_task": {
+        "notebook_path": "/Repos/ecommerce-pipeline/notebooks/01_bronze_load",
+        "base_parameters": {
+          "batch_date": "{{ds_nodash}}"
+        }
+      },
+      "new_cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "Standard_DS3_v2",
+        "num_workers": 2
+      }
+    },
+    {
+      "task_key": "silver_transform",
+      "description": "Clean and validate Bronze data into Silver Delta tables",
+      "depends_on": [{"task_key": "bronze_load"}],
+      "notebook_task": {
+        "notebook_path": "/Repos/ecommerce-pipeline/notebooks/02_silver_transform"
+      },
+      "new_cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "Standard_DS3_v2",
+        "num_workers": 2
+      }
+    },
+    {
+      "task_key": "gold_aggregate",
+      "description": "Build Gold business summaries from Silver tables",
+      "depends_on": [{"task_key": "silver_transform"}],
+      "notebook_task": {
+        "notebook_path": "/Repos/ecommerce-pipeline/notebooks/03_gold_aggregate"
+      },
+      "new_cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "Standard_DS3_v2",
+        "num_workers": 2
+      }
+    },
+    {
+      "task_key": "data_quality_check",
+      "description": "Run data quality report and alert if quality drops",
+      "depends_on": [{"task_key": "silver_transform"}],
+      "notebook_task": {
+        "notebook_path": "/Repos/ecommerce-pipeline/notebooks/04_data_quality"
+      },
+      "new_cluster": {
+        "spark_version": "13.3.x-scala2.12",
+        "node_type_id": "Standard_DS3_v2",
+        "num_workers": 1
+      }
+    }
+  ]
+}

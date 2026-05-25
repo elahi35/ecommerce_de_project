@@ -1,0 +1,51 @@
+product_id,product_name,category,brand,price,stock_qty,weight_kg,is_active,price_currency,discount_pct
+1,Streamlined non-volatile Local Area Network,Electronics,Larson-Garcia,2048.5,705,11.92,1,INR,5.0
+2,User-centric value-added toolset,Books,Flowers-Solis,3537.71,719,17.21,1,inr,10.0
+3,Implemented web-enabled projection,Beauty,"Boyd, Aguilar and Carson",2953.05,823,18.68,0,INR,20.0
+4,Up-sized zero administration algorithm,Clothing,Scott-Golden,3241.7,930,5.39,1,INR,0.0
+5,Vision-oriented system-worthy neural-net,Clothing,Smith Ltd,3965.22,609,15.0,1,,0.0
+6,Proactive coherent instruction set,Home,Riley-Richard,3446.5,716,8.11,1,,15.0
+7,Automated stable website,Electronics,Hunt-Garcia,2994.2,910,8.7,1,Inr,0.0
+8,Advanced grid-enabled hierarchy,Electronics,Brooks-Roth,1152.33,690,16.74,1,Inr,20.0
+9,De-engineered bi-directional success,Electronics,"Anderson, Perez and Sutton",3817.91,179,9.46,0,Inr,5.0
+10,Programmable even-keeled ability,Sports,Kline LLC,2185.07,833,9.89,1,,10.0
+11,User-centric static synergy,Home,Young Inc,1673.21,686,2.18,1,Inr,15.0
+12,Multi-tiered value-added concept,Beauty,"Brown, Daugherty and Taylor",2482.39,678,18.91,1,,0.0
+13,Business-focused bandwidth-monitored extranet,Books,"Horton, Schultz and Clarke",1269.47,118,19.41,0,INR,
+14,Stand-alone real-time infrastructure,Sports,Murphy-Ramirez,2315.26,55,3.83,1,,
+15,Horizontal 5thgeneration encoding,Home,Romero-Smith,3802.35,208,5.41,1,Inr,15.0
+16,Down-sized bi-directional open system,Beauty,"Nelson, Stone and Roy",2428.71,29,19.47,1,inr,10.0
+17,Profit-focused web-enabled capability,Sports,Edwards LLC,78.24,417,1.95,1,,0.0
+18,Digitized non-volatile help-desk,Beauty,Decker PLC,4162.39,510,18.66,1,Inr,15.0
+19,Compatible eco-centric project,Home,"Jones, Johnson and Torres",4901.42,249,9.19,1,,5.0
+20,Visionary local functionalities,Sports,Lutz-Davidson,2546.12,900,2.82,1,Inr,-5.0
+21,Innovative static emulation,Home,Wilson-Becker,1705.98,806,10.2,1,Inr,
+22,Quality-focused stable circuit,Books,Clark Inc,4189.0,593,19.98,0,inr,15.0
+23,Right-sized clear-thinking concept,Sports,Calhoun-Mejia,2426.86,340,11.08,0,,10.0
+24,Quality-focused incremental database,Clothing,Mack Group,4904.07,244,11.48,1,,0.0
+25,Persistent stable migration,Books,"Hines, Clark and Alexander",3726.08,722,18.28,0,,
+26,Streamlined bandwidth-monitored support,Beauty,Avila-Morales,4904.28,507,19.3,1,Inr,-5.0
+27,Programmable bi-directional conglomeration,Electronics,"Thomas, James and Wong",4372.21,450,2.08,0,INR,
+28,Re-engineered multimedia Local Area Network,Clothing,Carter Inc,2055.79,670,19.4,1,,-5.0
+29,Proactive coherent service-desk,Books,Hanson-Davies,1699.42,709,8.01,1,Inr,-5.0
+30,Cloned static structure,Beauty,Brown-Bernard,4298.12,389,19.09,0,INR,20.0
+31,Robust well-modulated open architecture,Electronics,Archer Inc,1181.5,700,18.43,1,INR,15.0
+32,Advanced actuating policy,Electronics,Smith-Ross,3804.24,720,17.46,0,inr,
+33,Reactive transitional standardization,Books,Whitaker-Bowen,4518.09,47,6.56,1,Inr,10.0
+34,Organized directional capacity,Books,"Brown, Cox and Fox",2159.13,250,10.67,1,inr,5.0
+35,Assimilated composite flexibility,Electronics,Wright-Li,3051.36,391,12.43,1,,20.0
+36,Multi-layered foreground initiative,Clothing,"Briggs, Jones and Watson",1168.62,653,5.15,1,INR,-5.0
+37,Cross-platform solution-oriented Internet solution,Home,Pierce-Lopez,4507.04,693,10.98,1,,10.0
+38,Multi-lateral analyzing implementation,Sports,"Hopkins, Garcia and Ferrell",1502.78,985,8.54,1,,-5.0
+39,Centralized background success,Books,Everett LLC,1004.09,393,17.08,1,inr,15.0
+40,Horizontal executive conglomeration,Sports,Richmond Ltd,1801.21,302,19.85,1,INR,-5.0
+41,Stand-alone secondary budgetary management,Beauty,"Carey, Garrett and Miller",1985.07,8,11.36,1,,-5.0
+42,Implemented 6thgeneration knowledgebase,Books,"Johnson, Wall and Cruz",3880.95,235,12.18,1,inr,
+43,Cross-group 6thgeneration encryption,Clothing,White-Brown,3108.25,694,15.14,1,INR,
+44,Business-focused zero tolerance customer loyalty,Beauty,Moses-Henderson,206.72,807,8.87,1,inr,0.0
+45,Multi-lateral bottom-line hub,Books,"Marshall, Faulkner and Harrison",1640.33,425,3.6,1,Inr,20.0
+46,Implemented 6thgeneration info-mediaries,Sports,"Solis, Dyer and Escobar",4568.3,850,3.37,0,Inr,
+47,Profit-focused homogeneous interface,Books,Williams Ltd,4023.12,479,19.26,1,inr,-5.0
+48,Networked hybrid groupware,Beauty,"Palmer, Manning and Smith",3623.84,406,19.35,1,INR,-5.0
+49,Programmable needs-based solution,Home,Trujillo-Chambers,79.45,549,2.56,1,Inr,20.0
+50,Devolved global info-mediaries,Home,Hernandez-Gregory,4113.86,962,7.49,1,,0.0

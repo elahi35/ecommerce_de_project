@@ -1,0 +1,501 @@
+order_id,customer_id,order_date,status,payment_method,shipping_city,shipping_country,total_amount,discount_code,delivery_date
+ORD-000001,144,2026-05-24T02:52:55.415104,cancelled,upi,Jayport,GY,9156.8,SAVE10,
+ORD-000002,180,2026-05-20T20:44:45.284982,delivered,upi,New Johnberg,SM,6509.93,FLAT50,2026-05-21
+ORD-000003,78,2026-05-20T10:46:26.214585,pending,net_banking,Zavalachester,UG,1205.4, ,
+ORD-000004,100,2026-05-15T18:47:05.537045,confirmed,net_banking,East Amandaview,CL,-100.0, ,
+ORD-000005,151,2026-05-06T11:08:47.141283,delivered,debit_card,North David,VC,-100.0,SAVE10,2026-05-14
+ORD-000006,105,2026-05-23T21:49:23.521956,cancelled,upi,Kevinville,GY,,FLAT50,
+ORD-000007,114,2026-05-03T09:38:53.834187,delivered,debit_card,Alyssamouth,KP,8561.73,,2026-05-12
+ORD-000008,16,2026-05-13T00:11:37.172153,shipped,net_banking,East Deborahhaven,FI,2795.02,,
+ORD-000009,170,2026-05-18T08:19:54.627876,pending,debit_card,Austinhaven,PA,-100.0,SAVE10,
+ORD-000010,86,2026-04-29T09:49:40.822330,pending,debit_card,South Jamesland,NZ,-100.0,FLAT50,
+ORD-000011,196,2026-04-30T02:27:24.180892,pending,cod,Jenkinshaven,CU,2111.22,FLAT50,
+ORD-000012,199,2026-05-10T18:09:35.255305,shipped,debit_card,North Trevor,NI,-100.0,SAVE10,
+ORD-000013,38,2026-05-20T08:57:57.182129,shipped,debit_card,Brandonbury,EG,5425.14,SAVE10,
+ORD-000014,34,2026-05-02T09:56:37.983777,pending,credit_card,Lake Stephanieburgh,OM,3614.51, ,
+ORD-000015,5,2026-05-01T22:10:47.322578,shipped,debit_card,Rubioland,MX,2690.41,,
+ORD-000016,30,2026-04-26T09:46:50.899839,cancelled,credit_card,New Katherine,TR,, ,
+ORD-000017,28,2026-05-20T03:32:51.613685,cancelled,net_banking,Port Destiny,SI,-100.0,SAVE10,
+ORD-000018,78,2026-04-29T14:13:43.776732,cancelled,net_banking,Port Marvin,BT,6451.24,SAVE10,
+ORD-000019,103,2026-05-17T22:12:05.805362,delivered,net_banking,Valdezfurt,IN,,,2026-05-19
+ORD-000020,83,2026-05-02T04:22:58.919056,pending,cod,Juliefurt,KI,1525.92,,
+ORD-000021,163,2026-05-03T03:34:35.394212,cancelled,cod,New Chris,CI,,,
+ORD-000022,136,2026-05-03T05:50:27.664186,cancelled,upi,Adamston,NE,-100.0,,
+ORD-000023,180,2026-05-15T06:28:51.581882,pending,credit_card,Port Tracy,FI,-100.0, ,
+ORD-000024,111,2026-05-05T18:56:00.620027,confirmed,net_banking,Lake Steven,MV,,,
+ORD-000025,103,2026-05-14T16:10:53.015205,delivered,net_banking,Port Marilynfort,MW,,,2026-05-20
+ORD-000026,96,2026-05-19T02:09:52.973840,shipped,debit_card,New Erin,BG,,SAVE10,
+ORD-000027,22,2026-05-13T07:01:37.938495,pending,credit_card,Port Stephen,GQ,-100.0,,
+ORD-000028,143,2026-05-16T21:45:48.131334,confirmed,credit_card,West Andrewstad,TO,-100.0, ,
+ORD-000029,172,2026-05-03T05:10:22.196296,shipped,credit_card,Fordmouth,VU,-100.0,,
+ORD-000030,74,2026-05-07T15:51:10.895316,pending,cod,Port Veronicaport,AL,3158.87, ,
+ORD-000031,55,2026-05-09T08:16:31.482041,cancelled,debit_card,Port Regina,AZ,6584.53,SAVE10,
+ORD-000032,143,2026-05-17T09:41:58.794124,shipped,upi,Davidfurt,LT,, ,
+ORD-000033,110,2026-05-01T06:15:43.852596,confirmed,cod,Port Emilyfort,PY,-100.0, ,
+ORD-000034,7,2026-05-06T15:13:21.971195,cancelled,cod,East Catherine,SC,-100.0,,
+ORD-000035,47,2026-05-18T14:27:21.448593,pending,upi,Wallacetown,KM,,,
+ORD-000036,2,2026-05-01T08:50:58.910736,shipped,debit_card,Port Amberfurt,CG,-100.0,,
+ORD-000037,37,2026-05-09T21:23:58.072350,pending,credit_card,Lake Alexanderborough,AL,-100.0,FLAT50,
+ORD-000038,108,2026-05-15T23:58:22.854059,delivered,net_banking,Pearsonmouth,AE,,,2026-05-21
+ORD-000039,153,2026-05-15T11:58:47.597374,cancelled,credit_card,North Patricia,DE,8839.25,FLAT50,
+ORD-000040,13,2026-04-25T10:54:05.963527,cancelled,credit_card,South Marcia,NO,-100.0,,
+ORD-000041,156,2026-05-15T01:33:40.226207,delivered,net_banking,Port Aaron,SL,4171.13, ,2026-05-17
+ORD-000042,111,2026-05-11T08:09:48.876020,shipped,credit_card,North Kevin,MG,-100.0, ,
+ORD-000043,135,2026-05-14T15:24:16.123128,delivered,upi,Port Eduardochester,MA,, ,2026-05-15
+ORD-000044,53,2026-04-30T06:44:20.490320,pending,upi,Grahamchester,FR,9455.97,,
+ORD-000045,84,2026-05-07T02:11:45.107765,shipped,credit_card,New Michael,PA,-100.0,,
+ORD-000046,34,2026-05-24T07:11:08.583517,confirmed,net_banking,Hurstchester,BB,5349.19, ,
+ORD-000047,172,2026-05-22T20:39:58.096627,cancelled,upi,Port William,CD,-100.0,SAVE10,
+ORD-000048,5,2026-05-10T06:06:04.801552,delivered,net_banking,Bradfordfurt,VE,, ,2026-05-17
+ORD-000049,104,2026-05-19T19:32:16.747897,cancelled,net_banking,Pattyville,UZ,,SAVE10,
+ORD-000050,44,2026-05-12T05:13:46.274812,shipped,cod,Stricklandburgh,TR,-100.0,,
+ORD-000051,112,2026-05-24T16:40:54.987697,pending,credit_card,Hallberg,MN,-100.0,,
+ORD-000052,21,2026-05-22T17:50:22.575997,cancelled,net_banking,New Travis,SV,-100.0,,
+ORD-000053,86,2026-05-06T09:16:15.447287,confirmed,debit_card,New Megan,ZM,-100.0,SAVE10,
+ORD-000054,131,2026-05-21T15:07:50.671077,cancelled,debit_card,Michelleland,TR,,,
+ORD-000055,61,2026-05-06T12:16:47.709523,confirmed,credit_card,South Thomasview,AU,1507.12,FLAT50,
+ORD-000056,40,2026-05-02T11:04:12.723826,cancelled,credit_card,Elliottfurt,PG,-100.0,,
+ORD-000057,194,2026-04-27T12:02:13.540255,delivered,cod,North Arthur,TO,, ,2026-05-07
+ORD-000058,161,2026-05-01T00:39:41.432186,shipped,upi,Jamesfort,SE,1552.03,,
+ORD-000059,162,2026-05-02T22:00:45.846613,delivered,upi,Maryburgh,ML,-100.0,SAVE10,2026-05-08
+ORD-000060,19,2026-04-25T09:37:21.581445,cancelled,upi,Nicholasport,MN,4644.34,SAVE10,
+ORD-000061,74,2026-05-15T05:04:27.638742,shipped,credit_card,Port Tannerside,AF,6464.43, ,
+ORD-000062,130,2026-05-10T00:58:13.701535,cancelled,net_banking,Laurenchester,DM,-100.0,SAVE10,
+ORD-000063,147,2026-05-15T10:49:26.769075,delivered,debit_card,West Gregory,BR,, ,2026-05-18
+ORD-000064,116,2026-04-27T22:43:33.362864,pending,credit_card,Jamesfurt,IE,,SAVE10,
+ORD-000065,166,2026-05-05T09:38:37.423759,cancelled,debit_card,Petersberg,LY,-100.0,,
+ORD-000066,135,2026-05-22T11:05:12.263515,delivered,cod,Knightville,PH,,,2026-05-27
+ORD-000067,105,2026-05-11T14:13:29.631621,delivered,upi,Rushhaven,NA,6805.03,,2026-05-13
+ORD-000068,25,2026-05-11T03:33:47.013877,shipped,cod,Mistyland,GN,,,
+ORD-000069,39,2026-05-07T15:53:32.826602,cancelled,upi,Williamchester,LI,-100.0,FLAT50,
+ORD-000070,80,2026-04-25T18:37:56.499225,shipped,net_banking,Port Margaretton,CO,-100.0,SAVE10,
+ORD-000071,144,2026-05-15T10:11:17.008465,shipped,net_banking,South Maria,VC,,FLAT50,
+ORD-000072,24,2026-04-28T19:47:19.687630,cancelled,net_banking,Antoniohaven,TM,5109.46,,
+ORD-000073,47,2026-05-02T03:47:09.704633,shipped,debit_card,East Renee,MX,,FLAT50,
+ORD-000074,36,2026-05-10T15:47:54.961987,confirmed,debit_card,Lake Stacy,KG,817.79, ,
+ORD-000075,190,2026-05-08T00:33:36.055505,cancelled,cod,East Michelle,BA,, ,
+ORD-000076,153,2026-04-28T15:49:01.438581,confirmed,net_banking,Houstonburgh,US,1584.81, ,
+ORD-000077,185,2026-05-07T03:26:00.850317,confirmed,net_banking,East Tanyamouth,TR,,FLAT50,
+ORD-000078,157,2026-05-10T08:18:54.741271,delivered,upi,West Stephanieborough,FI,,FLAT50,2026-05-19
+ORD-000079,80,2026-05-08T11:10:28.075337,confirmed,net_banking,Nicholasside,VE,9044.54,,
+ORD-000080,113,2026-05-05T11:53:37.957101,cancelled,net_banking,Lake Paul,SC,, ,
+ORD-000081,108,2026-05-08T04:48:55.664446,cancelled,debit_card,Juliastad,AO,-100.0,FLAT50,
+ORD-000082,14,2026-05-06T00:39:22.515815,shipped,net_banking,Lake Loriland,NR,-100.0,SAVE10,
+ORD-000083,32,2026-05-13T20:44:57.966027,cancelled,upi,Amandaborough,ME,884.56,,
+ORD-000084,132,2026-05-06T07:19:47.826227,delivered,debit_card,South Cory,IQ,8318.91,FLAT50,2026-05-14
+ORD-000085,7,2026-05-07T22:09:13.368598,shipped,net_banking,Loganbury,TN,-100.0,,
+ORD-000086,99,2026-05-23T22:44:34.465120,confirmed,credit_card,Dixonshire,CM,3780.38,,
+ORD-000087,183,2026-05-02T04:28:58.182559,pending,upi,Washingtonstad,SZ,7924.24,SAVE10,
+ORD-000088,121,2026-05-16T01:26:30.156589,shipped,debit_card,South Sabrinaport,UY,,,
+ORD-000089,2,2026-05-18T19:19:46.148346,cancelled,credit_card,Ricardotown,NG,239.09,FLAT50,
+ORD-000090,187,2026-05-03T06:22:50.692482,cancelled,cod,North Sarahfort,SR,5301.33,,
+ORD-000091,78,2026-05-23T12:59:27.699497,confirmed,credit_card,West Shawn,OM,, ,
+ORD-000092,17,2026-05-04T18:34:36.198170,delivered,credit_card,West Patty,SO,, ,2026-05-13
+ORD-000093,162,2026-05-19T17:57:44.474410,pending,cod,Port Coltonmouth,PY,-100.0,FLAT50,
+ORD-000094,110,2026-05-16T04:12:00.022834,shipped,credit_card,East Crystalmouth,SM,6167.36, ,
+ORD-000095,48,2026-05-08T11:54:55.940953,delivered,credit_card,Ryanfort,TM,,SAVE10,2026-05-17
+ORD-000096,130,2026-05-05T04:33:49.314826,cancelled,cod,Riveramouth,UG,,,
+ORD-000097,163,2026-05-24T00:33:26.374351,pending,net_banking,Port Donnafurt,SZ,,SAVE10,
+ORD-000098,18,2026-05-17T12:55:03.881051,shipped,upi,Jonathanton,SB,-100.0,SAVE10,
+ORD-000099,189,2026-05-20T21:53:11.417721,cancelled,upi,Jennaville,BW,, ,
+ORD-000100,165,2026-05-04T09:47:02.254320,shipped,debit_card,Kellishire,PS,-100.0,,
+ORD-000101,162,2026-05-05T20:08:34.126660,delivered,debit_card,East Joshuafurt,CU,8124.4,,2026-05-06
+ORD-000102,52,2026-05-10T13:26:26.622055,shipped,credit_card,Reneeport,DE,7921.54,,
+ORD-000103,132,2026-05-09T04:37:38.717401,shipped,net_banking,South Mark,ZA,-100.0,,
+ORD-000104,10,2026-05-07T09:02:48.363002,shipped,debit_card,North Dylan,ZW,2896.8,,
+ORD-000105,32,2026-05-10T05:46:10.022711,shipped,upi,East Stephenshire,YE,,,
+ORD-000106,87,2026-05-23T10:14:41.789492,delivered,debit_card,Beckermouth,CH,,,2026-06-01
+ORD-000107,22,2026-05-12T11:51:53.600737,shipped,net_banking,Stanleymouth,UY,-100.0,FLAT50,
+ORD-000108,76,2026-05-10T20:38:48.152667,cancelled,upi,Schneiderburgh,DE,,,
+ORD-000109,115,2026-05-21T15:43:11.382617,shipped,cod,Dianabury,FJ,7190.75,,
+ORD-000110,115,2026-05-16T09:38:35.686220,shipped,credit_card,North Marissaview,PA,, ,
+ORD-000111,71,2026-04-29T00:47:59.558163,delivered,credit_card,West Bretttown,MC,-100.0,,2026-05-05
+ORD-000112,192,2026-05-03T15:37:19.550406,cancelled,debit_card,Lake Katie,ZM,9530.25, ,
+ORD-000113,9,2026-05-16T21:27:41.579062,delivered,debit_card,New Nichole,GN,-100.0,,2026-05-22
+ORD-000114,146,2026-05-12T03:26:42.377392,delivered,credit_card,East Patriciachester,ZW,-100.0,,2026-05-18
+ORD-000115,114,2026-05-16T02:03:00.255012,shipped,credit_card,Morrisville,TV,-100.0,,
+ORD-000116,81,2026-05-09T02:16:32.493210,delivered,upi,South Brian,BT,2533.64,SAVE10,2026-05-12
+ORD-000117,133,2026-05-04T12:55:40.062577,delivered,net_banking,Higginsview,LI,9139.75,,2026-05-09
+ORD-000118,55,2026-05-11T14:31:57.163836,delivered,cod,Mccarthymouth,LI,,FLAT50,2026-05-13
+ORD-000119,19,2026-04-26T12:46:58.562675,confirmed,net_banking,Josephborough,EC,-100.0,,
+ORD-000120,175,2026-05-19T19:25:08.319740,pending,upi,Audreyton,RU,-100.0,SAVE10,
+ORD-000121,139,2026-04-27T07:39:34.972263,cancelled,upi,Crossview,PG,8918.75,FLAT50,
+ORD-000122,131,2026-05-16T13:53:18.916955,shipped,debit_card,Ortegamouth,CF,1257.56,FLAT50,
+ORD-000123,127,2026-05-11T07:06:17.218495,confirmed,credit_card,South Annaton,GY,-100.0,,
+ORD-000124,142,2026-05-06T11:57:41.233845,delivered,debit_card,Lake Cassidy,FM,6138.89,SAVE10,2026-05-11
+ORD-000125,184,2026-04-28T08:56:52.952058,delivered,net_banking,Frankview,IT,, ,2026-04-30
+ORD-000126,82,2026-05-21T09:28:58.220628,confirmed,credit_card,Kevinshire,SK,-100.0, ,
+ORD-000127,33,2026-04-29T22:28:23.245761,shipped,cod,Reneeberg,KI,6415.95,FLAT50,
+ORD-000128,129,2026-05-19T19:55:20.222209,delivered,credit_card,Lake Alyssamouth,CI,-100.0,FLAT50,2026-05-24
+ORD-000129,42,2026-05-13T18:27:03.826188,confirmed,upi,Dominguezstad,ST,9350.64,,
+ORD-000130,73,2026-05-13T06:46:13.175914,cancelled,credit_card,Jessemouth,ME,-100.0, ,
+ORD-000131,33,2026-05-21T01:12:36.672345,shipped,upi,Duranfurt,MC,6163.56, ,
+ORD-000132,152,2026-05-09T04:46:22.956545,confirmed,cod,Kevinland,LI,-100.0, ,
+ORD-000133,87,2026-05-08T16:29:19.390420,cancelled,cod,New Meganstad,OM,459.88,SAVE10,
+ORD-000134,165,2026-05-10T22:26:15.474612,pending,cod,West John,KG,2683.33, ,
+ORD-000135,159,2026-05-02T17:02:21.252162,delivered,credit_card,Brandonport,VC,-100.0, ,2026-05-07
+ORD-000136,124,2026-05-01T01:58:48.028626,shipped,debit_card,West Tracie,LB,-100.0,,
+ORD-000137,117,2026-05-23T15:07:59.319495,shipped,credit_card,New Donaldfort,KZ,6901.71,,
+ORD-000138,124,2026-05-16T18:07:58.578692,delivered,net_banking,Myersburgh,BI,-100.0,FLAT50,2026-05-22
+ORD-000139,188,2026-04-25T10:28:27.512490,shipped,upi,East Alanburgh,PG,9754.97,,
+ORD-000140,144,2026-04-29T21:03:39.888373,cancelled,credit_card,Port Craigmouth,LS,,SAVE10,
+ORD-000141,116,2026-05-06T08:09:05.675616,shipped,debit_card,Richardsonland,AU,1451.73,,
+ORD-000142,158,2026-05-04T07:19:39.722450,delivered,net_banking,Johnstonbury,SG,2520.29,,2026-05-14
+ORD-000143,49,2026-05-02T05:08:04.272825,shipped,debit_card,Hallshire,KE,-100.0,,
+ORD-000144,79,2026-05-13T15:03:35.822810,delivered,net_banking,East Lisaview,SC,, ,2026-05-21
+ORD-000145,56,2026-05-08T10:46:21.189531,confirmed,cod,Collinshaven,TO,3561.31,,
+ORD-000146,153,2026-05-19T09:10:05.758452,delivered,net_banking,Lake Emily,CM,2893.2,SAVE10,2026-05-26
+ORD-000147,68,2026-05-07T18:27:56.201993,confirmed,upi,Brittanyside,CZ,,SAVE10,
+ORD-000148,14,2026-04-30T16:56:19.415912,delivered,cod,Lisaburgh,FR,, ,2026-05-05
+ORD-000149,99,2026-05-12T21:36:20.181934,pending,cod,West Samantha,IT,-100.0,,
+ORD-000150,175,2026-04-27T00:26:38.665696,cancelled,cod,Bobbyside,AF,1232.17,,
+ORD-000151,87,2026-04-30T10:47:23.042574,shipped,cod,Whiteside,BW,9392.54,FLAT50,
+ORD-000152,131,2026-05-04T23:15:48.813323,cancelled,net_banking,South Natalieville,KP,5025.78,SAVE10,
+ORD-000153,183,2026-05-23T08:35:25.249257,confirmed,upi,Isaiahchester,BI,-100.0,,
+ORD-000154,156,2026-04-28T14:13:48.975511,confirmed,cod,South Johnfurt,IN,-100.0,,
+ORD-000155,101,2026-04-26T07:06:40.076917,confirmed,cod,Arroyomouth,ML,, ,
+ORD-000156,130,2026-05-19T18:04:24.037643,shipped,cod,New Manuel,AO,-100.0, ,
+ORD-000157,122,2026-05-20T06:51:08.202549,shipped,credit_card,Daleburgh,SZ,-100.0,SAVE10,
+ORD-000158,150,2026-05-16T01:50:38.678890,delivered,upi,South Kelseyfort,MW,-100.0,SAVE10,2026-05-26
+ORD-000159,68,2026-05-09T05:02:55.636590,delivered,cod,Johnland,SI,-100.0,SAVE10,2026-05-19
+ORD-000160,44,2026-05-14T17:51:42.198911,delivered,cod,West Michael,TM,-100.0,,2026-05-17
+ORD-000161,9,2026-05-22T22:07:08.082766,confirmed,cod,East Levi,ZW,9484.64,FLAT50,
+ORD-000162,113,2026-05-05T18:27:15.519345,pending,upi,Rebeccahaven,SL,,FLAT50,
+ORD-000163,129,2026-05-02T07:16:30.272696,delivered,cod,Port Daniel,TV,-100.0,SAVE10,2026-05-05
+ORD-000164,54,2026-04-26T17:19:15.975989,cancelled,cod,Amberfort,LT,-100.0,,
+ORD-000165,97,2026-04-26T03:16:07.206080,cancelled,upi,Lake Alexandra,ET,, ,
+ORD-000166,140,2026-05-20T01:22:04.299252,shipped,upi,Markfurt,KR,-100.0,,
+ORD-000167,124,2026-04-26T03:20:36.353762,cancelled,debit_card,East Jacobville,SC,, ,
+ORD-000168,58,2026-05-07T00:03:41.834019,shipped,upi,Ericashire,BB,-100.0,FLAT50,
+ORD-000169,82,2026-04-27T00:23:48.310075,delivered,net_banking,Lanceland,NI,-100.0,,2026-05-02
+ORD-000170,147,2026-05-09T14:19:56.544824,pending,cod,Lake Jessicaberg,GM,,,
+ORD-000171,75,2026-05-18T01:35:19.517999,confirmed,credit_card,West Lauraton,KN,-100.0,SAVE10,
+ORD-000172,114,2026-05-13T13:17:11.447955,shipped,upi,North Jameston,FM,7486.02,FLAT50,
+ORD-000173,70,2026-05-05T15:19:48.761123,cancelled,cod,Burtonfort,TJ,6976.9,SAVE10,
+ORD-000174,190,2026-05-11T04:15:34.159875,cancelled,cod,Petersonshire,BE,2430.86, ,
+ORD-000175,164,2026-04-29T09:29:07.751851,confirmed,debit_card,West Tammy,AM,,,
+ORD-000176,26,2026-05-04T12:31:31.258853,delivered,debit_card,Ryanton,DE,-100.0,FLAT50,2026-05-11
+ORD-000177,123,2026-05-04T17:54:25.221430,delivered,debit_card,Taylorchester,KH,,,2026-05-09
+ORD-000178,197,2026-04-27T13:42:34.982569,pending,credit_card,North William,IS,6540.37, ,
+ORD-000179,45,2026-05-14T00:36:04.049790,pending,net_banking,New Jasonborough,VA,8828.34,SAVE10,
+ORD-000180,127,2026-05-02T00:19:09.814518,delivered,debit_card,Joyceborough,BT,,SAVE10,2026-05-03
+ORD-000181,146,2026-05-17T23:35:08.331577,shipped,cod,North Jerryhaven,TV,,,
+ORD-000182,165,2026-05-13T08:53:36.463046,delivered,cod,Gambleton,GW,5266.97, ,2026-05-21
+ORD-000183,50,2026-05-02T01:41:39.702807,shipped,credit_card,Shawnhaven,SY,-100.0,,
+ORD-000184,184,2026-04-27T17:01:40.658077,shipped,debit_card,Lewisland,ID,,,
+ORD-000185,173,2026-05-02T02:39:25.962243,cancelled,debit_card,North Kenneth,BN,-100.0,,
+ORD-000186,132,2026-04-28T19:59:30.041045,delivered,upi,Montgomerymouth,EG,-100.0,SAVE10,2026-05-01
+ORD-000187,123,2026-05-13T06:47:24.576965,confirmed,upi,Charlesmouth,TO,9361.46,,
+ORD-000188,61,2026-05-21T17:39:02.203919,delivered,net_banking,Lake Justin,AF,,,2026-05-31
+ORD-000189,3,2026-05-15T08:46:58.573807,cancelled,upi,South Georgeberg,AG,-100.0,FLAT50,
+ORD-000190,171,2026-05-13T19:08:53.878279,pending,credit_card,Lake Jessicamouth,KH,4680.68,,
+ORD-000191,181,2026-04-28T05:37:55.696318,cancelled,upi,Jaclynfort,GB,-100.0,,
+ORD-000192,158,2026-05-12T23:03:54.944693,shipped,debit_card,Wilsonstad,KW,2230.33,,
+ORD-000193,117,2026-05-02T22:52:31.556066,confirmed,cod,Alanmouth,FI,-100.0, ,
+ORD-000194,194,2026-05-21T19:14:02.988991,delivered,cod,North Matthew,IR,8029.85,FLAT50,2026-05-31
+ORD-000195,135,2026-05-16T09:55:07.704431,pending,net_banking,Lake Kelli,PY,,SAVE10,
+ORD-000196,29,2026-05-18T22:01:29.750233,cancelled,credit_card,Port Angela,TM,-100.0,FLAT50,
+ORD-000197,138,2026-05-23T23:00:18.287011,cancelled,debit_card,Markland,ST,-100.0,,
+ORD-000198,175,2026-05-22T05:18:00.731951,pending,debit_card,South Justin,DM,,SAVE10,
+ORD-000199,115,2026-04-26T09:57:50.833210,cancelled,credit_card,East Jeremyport,KN,-100.0,,
+ORD-000200,145,2026-04-27T08:18:55.438533,delivered,credit_card,Wheelerborough,VE,-100.0,,2026-04-28
+ORD-000201,66,2026-04-27T00:50:11.295278,delivered,credit_card,New Jessetown,AF,-100.0,SAVE10,2026-04-28
+ORD-000202,89,2026-05-24T03:20:13.359526,delivered,credit_card,New Lauraland,BI,5434.58,SAVE10,2026-06-01
+ORD-000203,74,2026-04-27T13:31:52.384749,pending,net_banking,Williamston,GN,1840.81,,
+ORD-000204,98,2026-05-09T06:25:27.939587,shipped,net_banking,Penabury,SC,,,
+ORD-000205,175,2026-04-27T21:03:43.345238,pending,cod,Rodriguezborough,LK,,SAVE10,
+ORD-000206,138,2026-05-22T00:16:15.842640,confirmed,net_banking,Carrtown,GB,-100.0,FLAT50,
+ORD-000207,194,2026-05-07T20:36:45.607532,pending,credit_card,West Mary,BY,, ,
+ORD-000208,137,2026-05-02T02:32:18.325633,delivered,net_banking,Toddbury,DZ,8242.44,,2026-05-08
+ORD-000209,71,2026-05-23T20:11:27.612334,confirmed,debit_card,Danielsmouth,CH,-100.0,SAVE10,
+ORD-000210,170,2026-05-09T16:58:23.026663,pending,net_banking,Kendraberg,ER,6168.49,FLAT50,
+ORD-000211,18,2026-05-08T14:06:15.506878,confirmed,credit_card,Watsonland,AZ,, ,
+ORD-000212,63,2026-05-16T02:18:30.326077,pending,credit_card,Blankenshipfurt,ZA,4052.54, ,
+ORD-000213,194,2026-05-23T16:56:51.429973,confirmed,credit_card,New Christopherfurt,BF,,FLAT50,
+ORD-000214,82,2026-05-20T12:51:13.888555,cancelled,cod,Lake Debraville,DZ,-100.0,,
+ORD-000215,78,2026-05-06T14:47:01.653811,confirmed,debit_card,Travisstad,MN,-100.0,FLAT50,
+ORD-000216,77,2026-05-07T00:50:22.069324,delivered,upi,Rosebury,ID,-100.0,FLAT50,2026-05-14
+ORD-000217,127,2026-05-03T14:09:05.784373,cancelled,credit_card,Port Danielle,PG,-100.0,,
+ORD-000218,82,2026-05-10T23:09:38.892991,cancelled,net_banking,Tomview,NE,,,
+ORD-000219,194,2026-04-29T01:57:05.700825,confirmed,cod,Stevenstown,HN,4761.51,,
+ORD-000220,119,2026-05-05T17:22:42.149023,confirmed,credit_card,South Daniel,LV,, ,
+ORD-000221,35,2026-05-01T13:57:19.935196,cancelled,net_banking,Port Brooke,VA,2466.44,,
+ORD-000222,116,2026-05-23T18:14:13.240670,pending,upi,Nataliefurt,BN,-100.0,FLAT50,
+ORD-000223,69,2026-05-14T20:58:52.528554,pending,net_banking,West Michael,AG,-100.0,SAVE10,
+ORD-000224,49,2026-04-28T18:12:32.483159,pending,cod,Christopherport,CA,-100.0,FLAT50,
+ORD-000225,54,2026-05-02T10:52:32.662997,delivered,upi,Susanhaven,CZ,3066.72,FLAT50,2026-05-06
+ORD-000226,192,2026-05-23T19:04:04.868286,pending,net_banking,Wardborough,DJ,-100.0, ,
+ORD-000227,102,2026-05-04T14:57:17.357750,confirmed,debit_card,Johnstad,ML,,,
+ORD-000228,137,2026-05-21T14:18:44.549762,delivered,upi,East Tylerside,MX,, ,2026-05-29
+ORD-000229,26,2026-05-18T10:18:14.086427,delivered,net_banking,East James,PS,,FLAT50,2026-05-24
+ORD-000230,106,2026-05-19T09:42:12.785289,shipped,credit_card,East Laura,AT,5647.12,FLAT50,
+ORD-000231,67,2026-05-16T20:17:21.812228,pending,cod,Shanestad,SI,-100.0,,
+ORD-000232,40,2026-05-24T21:19:51.557756,shipped,debit_card,South Emily,AG,, ,
+ORD-000233,128,2026-04-28T21:50:42.011030,confirmed,cod,South John,DJ,-100.0,,
+ORD-000234,196,2026-04-30T23:41:45.442498,shipped,net_banking,Davidfurt,ZW,-100.0,,
+ORD-000235,44,2026-05-10T05:06:34.313754,delivered,upi,Port Julie,RO,-100.0, ,2026-05-18
+ORD-000236,139,2026-05-06T14:02:45.212875,confirmed,credit_card,West Eric,BG,5263.25,SAVE10,
+ORD-000237,106,2026-04-27T21:59:04.946726,pending,debit_card,Timothyland,HR,8433.32,SAVE10,
+ORD-000238,3,2026-04-27T01:37:08.165244,confirmed,debit_card,Heatherton,HN,,SAVE10,
+ORD-000239,164,2026-05-09T20:47:05.846235,cancelled,cod,Lake Jessicaborough,JO,-100.0,,
+ORD-000240,2,2026-05-04T19:14:34.261892,pending,cod,Mariaburgh,MK,5538.85,SAVE10,
+ORD-000241,185,2026-05-11T17:51:43.732784,cancelled,upi,Masonbury,PW,,SAVE10,
+ORD-000242,179,2026-04-28T19:21:33.975316,cancelled,net_banking,Annetteland,KI,8071.37,SAVE10,
+ORD-000243,135,2026-04-26T21:11:00.076146,pending,debit_card,Cynthiaburgh,MV,-100.0, ,
+ORD-000244,91,2026-05-14T03:54:43.366343,shipped,upi,Jerryside,US,7959.62,,
+ORD-000245,118,2026-05-22T21:46:38.970463,delivered,cod,South Renee,AU,-100.0,FLAT50,2026-05-27
+ORD-000246,168,2026-05-04T23:08:28.888255,pending,credit_card,Waltermouth,CL,,,
+ORD-000247,122,2026-05-23T00:49:12.018570,cancelled,credit_card,Wardburgh,ES,-100.0,FLAT50,
+ORD-000248,128,2026-05-20T02:35:46.142621,pending,net_banking,Jeanneville,RU,, ,
+ORD-000249,136,2026-05-01T22:13:11.864430,pending,credit_card,Jonathanberg,DZ,-100.0, ,
+ORD-000250,70,2026-05-10T19:18:44.886245,delivered,credit_card,South Jodibury,PA,-100.0,,2026-05-19
+ORD-000251,169,2026-05-01T22:27:34.804383,cancelled,credit_card,Lake Aaron,CO,,SAVE10,
+ORD-000252,151,2026-05-15T23:22:09.179571,confirmed,debit_card,East Brittanyland,AT,-100.0,,
+ORD-000253,77,2026-05-20T16:06:25.654891,pending,debit_card,North Richardhaven,BI,-100.0,,
+ORD-000254,85,2026-05-04T22:24:04.947556,cancelled,net_banking,West Shane,MG,7568.31,SAVE10,
+ORD-000255,191,2026-05-13T10:15:33.076828,cancelled,upi,New Tyler,MN,,FLAT50,
+ORD-000256,88,2026-05-22T03:21:05.924859,pending,cod,Seanland,TT,-100.0,,
+ORD-000257,8,2026-05-16T22:48:03.597561,shipped,upi,Angelaside,IQ,,,
+ORD-000258,92,2026-05-03T05:14:12.178845,confirmed,cod,West Anthony,ZM,,FLAT50,
+ORD-000259,170,2026-05-16T07:56:19.618326,cancelled,net_banking,Lawsonburgh,BZ,-100.0,,
+ORD-000260,183,2026-05-21T20:06:04.421355,confirmed,credit_card,East Bailey,DO,866.28,,
+ORD-000261,190,2026-05-24T06:15:34.903930,confirmed,net_banking,Johnsonfurt,AL,3200.95,SAVE10,
+ORD-000262,79,2026-05-22T21:23:19.957793,pending,net_banking,East Williammouth,BF,,SAVE10,
+ORD-000263,23,2026-05-17T20:18:30.613363,confirmed,debit_card,Riveramouth,BB,-100.0, ,
+ORD-000264,105,2026-05-16T08:44:37.352341,cancelled,credit_card,Perrytown,NI,, ,
+ORD-000265,153,2026-05-07T11:31:39.674407,pending,cod,Lake Mistyview,BD,,SAVE10,
+ORD-000266,106,2026-05-18T20:25:15.135471,shipped,net_banking,Williamville,MX,-100.0, ,
+ORD-000267,147,2026-05-13T03:13:53.835685,confirmed,cod,Boothview,CG,,FLAT50,
+ORD-000268,69,2026-05-20T14:58:59.663821,confirmed,upi,Port Michealchester,DJ,2720.65,SAVE10,
+ORD-000269,112,2026-04-29T04:46:20.926723,confirmed,upi,Wongtown,KM,,SAVE10,
+ORD-000270,65,2026-05-14T03:41:01.971847,shipped,debit_card,Port Pamelaland,AM,, ,
+ORD-000271,51,2026-04-30T20:27:54.658955,cancelled,net_banking,Mcneilmouth,GE,,SAVE10,
+ORD-000272,86,2026-05-16T11:46:10.780572,delivered,cod,Wrightfurt,BA,,,2026-05-22
+ORD-000273,167,2026-05-03T10:28:16.836692,delivered,cod,East Russellborough,AF,, ,2026-05-07
+ORD-000274,81,2026-05-04T02:07:37.579722,delivered,debit_card,Stevenshire,GR,,,2026-05-12
+ORD-000275,63,2026-05-16T04:07:14.376870,cancelled,upi,Port Luis,NA,,,
+ORD-000276,145,2026-04-28T06:37:10.112835,pending,debit_card,Williamsport,PA,-100.0,FLAT50,
+ORD-000277,7,2026-05-15T14:37:12.962192,cancelled,net_banking,Lake Jeffrey,DE,9432.6,,
+ORD-000278,178,2026-05-05T05:27:15.503309,shipped,credit_card,Jenniferland,KE,,,
+ORD-000279,163,2026-05-12T16:33:34.759798,confirmed,upi,Alvarezhaven,GT,-100.0,FLAT50,
+ORD-000280,97,2026-05-19T15:32:21.482938,delivered,credit_card,Port Karl,EC,-100.0,,2026-05-29
+ORD-000281,137,2026-05-06T06:19:47.791568,delivered,cod,Michaelhaven,PL,-100.0,,2026-05-15
+ORD-000282,93,2026-05-23T21:19:35.838961,pending,cod,Port Meganmouth,NL,5958.51,SAVE10,
+ORD-000283,169,2026-05-05T10:50:48.284057,confirmed,upi,North Brianmouth,HU,-100.0,SAVE10,
+ORD-000284,166,2026-05-06T21:10:12.076697,cancelled,net_banking,Underwoodchester,LU,,,
+ORD-000285,3,2026-04-25T16:16:53.042791,pending,credit_card,East Jacobland,MR,-100.0, ,
+ORD-000286,149,2026-05-09T10:53:53.890763,cancelled,cod,Katherinestad,CF,,,
+ORD-000287,198,2026-05-04T07:51:53.794513,delivered,cod,Port Samantha,BB,6919.85,,2026-05-05
+ORD-000288,27,2026-05-08T00:47:28.497221,delivered,upi,East Austinstad,IT,4188.96,SAVE10,2026-05-11
+ORD-000289,80,2026-05-09T14:06:57.368223,shipped,upi,Johnville,GH,4580.56, ,
+ORD-000290,90,2026-05-04T18:41:43.862897,delivered,net_banking,Rodneyside,VU,-100.0,,2026-05-10
+ORD-000291,77,2026-04-29T22:52:07.608767,pending,credit_card,South Sarahside,AU,8111.35,SAVE10,
+ORD-000292,166,2026-05-11T12:57:03.171978,shipped,credit_card,North Amy,VC,6787.54,FLAT50,
+ORD-000293,45,2026-05-23T03:06:56.219795,cancelled,cod,Andersonburgh,VC,-100.0,,
+ORD-000294,60,2026-04-25T22:34:48.556497,delivered,net_banking,East Nichole,ZW,6316.12,,2026-05-02
+ORD-000295,189,2026-05-12T19:23:14.359706,pending,cod,Padillaton,NR,, ,
+ORD-000296,100,2026-05-16T19:46:08.375550,delivered,credit_card,Taylormouth,MN,7062.12,,2026-05-18
+ORD-000297,27,2026-05-06T03:07:10.116105,cancelled,cod,East Ginatown,CA,,FLAT50,
+ORD-000298,30,2026-05-09T08:07:58.047497,delivered,upi,Port Timothy,EC,, ,2026-05-15
+ORD-000299,100,2026-05-20T12:09:19.158600,cancelled,cod,Grantville,NL,3955.81,,
+ORD-000300,118,2026-05-21T08:38:58.005560,shipped,cod,Carriehaven,SK,-100.0,,
+ORD-000301,152,2026-04-30T06:02:03.577853,cancelled,credit_card,Davidton,DM,,SAVE10,
+ORD-000302,79,2026-05-20T21:37:51.604344,confirmed,credit_card,East Rachel,SY,-100.0,FLAT50,
+ORD-000303,100,2026-05-15T13:19:41.966429,cancelled,net_banking,Bellhaven,AF,-100.0,,
+ORD-000304,48,2026-05-24T14:05:59.327595,delivered,net_banking,Martinezfort,CL,-100.0,FLAT50,2026-06-02
+ORD-000305,126,2026-05-02T17:03:55.081294,confirmed,upi,New Wendyport,MR,,,
+ORD-000306,14,2026-04-30T02:47:03.787638,cancelled,upi,West Karen,BG,,FLAT50,
+ORD-000307,99,2026-05-20T04:57:01.425238,confirmed,cod,Port Jennifer,TL,,,
+ORD-000308,107,2026-04-28T10:18:18.348267,delivered,net_banking,New Anthony,EC,4912.56, ,2026-04-29
+ORD-000309,75,2026-04-29T05:35:40.613294,confirmed,credit_card,North Jacob,BS,-100.0,,
+ORD-000310,200,2026-05-01T09:54:41.404036,confirmed,net_banking,New Jenniferburgh,HN,, ,
+ORD-000311,29,2026-05-07T07:32:37.839074,cancelled,cod,West Denisebury,IT,-100.0,,
+ORD-000312,194,2026-04-28T16:20:18.265662,cancelled,credit_card,Elizabethfort,KG,, ,
+ORD-000313,109,2026-05-05T14:30:20.685296,confirmed,credit_card,Maddoxland,US,-100.0,FLAT50,
+ORD-000314,9,2026-05-08T07:51:45.486946,shipped,net_banking,Glovershire,PG,2665.01,,
+ORD-000315,199,2026-05-23T11:31:33.441051,pending,debit_card,Davisshire,SY,-100.0, ,
+ORD-000316,182,2026-04-29T03:19:39.323575,shipped,cod,Deniseport,NP,6346.07, ,
+ORD-000317,53,2026-04-29T14:12:28.292277,confirmed,debit_card,Toddbury,LS,-100.0,,
+ORD-000318,72,2026-05-03T05:55:15.947438,cancelled,cod,Woodburgh,TN,,,
+ORD-000319,147,2026-05-23T14:29:36.324650,shipped,upi,Port Kristymouth,MZ,-100.0,SAVE10,
+ORD-000320,193,2026-04-28T02:05:16.473912,confirmed,net_banking,Teresatown,NI,,FLAT50,
+ORD-000321,64,2026-05-11T06:16:18.798497,confirmed,debit_card,Lake Tracyfurt,US,7128.38,,
+ORD-000322,37,2026-05-12T00:10:54.560002,delivered,cod,Russellville,BG,-100.0,,2026-05-19
+ORD-000323,20,2026-05-09T07:28:10.598825,delivered,credit_card,North Kimberlyborough,LU,-100.0,,2026-05-15
+ORD-000324,125,2026-05-10T16:06:00.046278,delivered,upi,East Karen,ZM,-100.0,SAVE10,2026-05-18
+ORD-000325,17,2026-05-03T15:21:57.151306,shipped,cod,Ryanbury,VA,,FLAT50,
+ORD-000326,69,2026-05-04T18:18:30.533880,delivered,upi,New Davidton,SB,, ,2026-05-14
+ORD-000327,145,2026-05-09T11:14:26.961813,confirmed,net_banking,Wilsonchester,CN,-100.0,SAVE10,
+ORD-000328,26,2026-05-22T04:52:54.179271,pending,net_banking,North Bobby,PS,212.0,,
+ORD-000329,1,2026-05-15T16:58:50.430223,delivered,net_banking,Rhondafort,WS,-100.0,FLAT50,2026-05-20
+ORD-000330,71,2026-05-20T14:33:25.096767,confirmed,credit_card,New Alyssa,BJ,,SAVE10,
+ORD-000331,171,2026-04-27T06:14:26.758115,shipped,debit_card,Ayalatown,UA,-100.0,,
+ORD-000332,110,2026-05-14T13:35:49.977683,confirmed,credit_card,New Joseph,ST,7051.8,FLAT50,
+ORD-000333,20,2026-05-19T04:50:14.714386,delivered,debit_card,East Carmen,CD,-100.0,,2026-05-20
+ORD-000334,179,2026-05-22T11:15:00.159693,pending,upi,Floresport,CR,,FLAT50,
+ORD-000335,19,2026-05-20T06:40:29.368366,delivered,debit_card,Theresaview,AO,-100.0,SAVE10,2026-05-22
+ORD-000336,95,2026-05-04T16:08:51.766232,shipped,upi,New Jennifermouth,LK,1414.44,FLAT50,
+ORD-000337,136,2026-05-19T15:44:49.520456,pending,cod,Aaronport,IT,-100.0,FLAT50,
+ORD-000338,90,2026-05-04T00:54:55.318116,delivered,debit_card,Reginaldview,NA,6299.4,,2026-05-14
+ORD-000339,56,2026-05-04T13:12:40.262661,delivered,credit_card,South Scottberg,CU,8971.1,SAVE10,2026-05-14
+ORD-000340,90,2026-05-13T06:08:16.154825,delivered,net_banking,West Marcus,VA,3179.31,FLAT50,2026-05-18
+ORD-000341,64,2026-05-21T02:53:48.851312,pending,cod,Lake Evanport,CV,-100.0, ,
+ORD-000342,200,2026-05-07T22:41:50.417335,shipped,credit_card,Joshualand,LY,-100.0,,
+ORD-000343,133,2026-05-08T15:55:02.533492,confirmed,cod,New Johnnyfort,AL,-100.0,,
+ORD-000344,166,2026-05-04T14:46:31.982409,shipped,credit_card,New Christopher,TL,7848.83,,
+ORD-000345,29,2026-04-28T11:25:51.958524,delivered,debit_card,Jonesberg,SB,-100.0,SAVE10,2026-05-07
+ORD-000346,93,2026-05-02T16:25:53.720456,pending,upi,North Mary,MT,-100.0,,
+ORD-000347,140,2026-04-30T19:20:43.372684,shipped,debit_card,Port Sophiafort,JM,7639.12,SAVE10,
+ORD-000348,18,2026-05-14T12:42:26.566045,cancelled,credit_card,South Derrick,SV,2658.74,SAVE10,
+ORD-000349,130,2026-05-09T21:08:21.881226,delivered,upi,Riggsport,IT,-100.0,,2026-05-16
+ORD-000350,22,2026-05-13T21:22:46.321456,delivered,cod,Callahanland,RU,5399.67,,2026-05-15
+ORD-000351,21,2026-05-18T04:47:41.457934,shipped,cod,Gordonstad,KZ,9213.2, ,
+ORD-000352,101,2026-04-28T18:38:29.395086,shipped,cod,Jacksonfort,MW,-100.0,SAVE10,
+ORD-000353,179,2026-05-13T17:26:40.983402,shipped,net_banking,Lake Sylvia,GT,7313.09,SAVE10,
+ORD-000354,23,2026-05-16T09:32:04.670864,confirmed,net_banking,Michaelchester,IE,-100.0, ,
+ORD-000355,80,2026-05-15T19:11:05.296309,pending,debit_card,West Danaside,LI,-100.0,FLAT50,
+ORD-000356,42,2026-05-03T10:54:16.327869,pending,net_banking,Joshuaville,VA,-100.0, ,
+ORD-000357,43,2026-05-16T02:36:00.559170,shipped,upi,Lake Kimberlyshire,TV,,SAVE10,
+ORD-000358,86,2026-05-04T08:58:29.960627,pending,net_banking,West Sandra,KE,2756.21,,
+ORD-000359,161,2026-05-16T15:25:42.783154,cancelled,credit_card,West Kelseyport,MW,-100.0,,
+ORD-000360,128,2026-05-14T20:59:44.601160,pending,cod,Davidport,GN,1710.47,,
+ORD-000361,147,2026-05-14T13:34:39.011184,pending,credit_card,East Justinside,EG,-100.0,SAVE10,
+ORD-000362,4,2026-04-28T21:28:30.479977,pending,debit_card,Martinmouth,MV,,,
+ORD-000363,46,2026-05-03T00:06:41.676141,confirmed,credit_card,Lauraport,YE,-100.0,,
+ORD-000364,83,2026-05-10T20:09:52.324589,confirmed,debit_card,Karenside,KE,-100.0,,
+ORD-000365,20,2026-04-27T13:24:28.410405,shipped,cod,Buchanantown,JP,-100.0,SAVE10,
+ORD-000366,58,2026-05-05T17:43:39.064539,confirmed,cod,Wellsmouth,AZ,,SAVE10,
+ORD-000367,73,2026-05-23T14:52:55.614957,delivered,upi,North Mark,MZ,-100.0,,2026-05-24
+ORD-000368,52,2026-05-16T23:49:02.850332,shipped,upi,Geraldhaven,LV,, ,
+ORD-000369,119,2026-05-11T19:41:52.613244,confirmed,upi,New Thomas,KW,,FLAT50,
+ORD-000370,195,2026-05-16T06:41:51.865894,cancelled,debit_card,Lake Brandonville,IR,,SAVE10,
+ORD-000371,139,2026-05-13T19:31:55.862473,confirmed,upi,South Kirsten,CG,-100.0,SAVE10,
+ORD-000372,1,2026-05-10T03:05:16.325980,shipped,net_banking,New Rebeccaville,CY,-100.0,,
+ORD-000373,53,2026-05-03T17:30:48.115167,pending,cod,Brianburgh,CH,,,
+ORD-000374,37,2026-05-11T22:26:09.785646,pending,upi,Lake Martha,NZ,975.62, ,
+ORD-000375,180,2026-05-20T22:23:55.676125,delivered,upi,Aguirreview,SY,-100.0,SAVE10,2026-05-30
+ORD-000376,130,2026-04-28T20:27:24.825386,pending,debit_card,South Juliefort,CI,,SAVE10,
+ORD-000377,146,2026-04-28T13:40:16.659550,cancelled,credit_card,South Walter,CI,4378.08,FLAT50,
+ORD-000378,67,2026-04-30T23:55:05.498742,shipped,upi,East Jenniferstad,NP,,,
+ORD-000379,116,2026-05-14T02:10:56.512258,shipped,upi,Lake Glenn,AG,2374.43,FLAT50,
+ORD-000380,28,2026-05-16T20:59:21.403447,cancelled,debit_card,Wrightland,US,,,
+ORD-000381,105,2026-04-26T21:37:41.754079,shipped,credit_card,South Andreaport,BO,5382.45,,
+ORD-000382,119,2026-05-12T06:34:54.215353,shipped,upi,New Luismouth,PL,8532.2,FLAT50,
+ORD-000383,181,2026-05-04T13:48:18.494181,shipped,cod,New Eric,CI,,FLAT50,
+ORD-000384,183,2026-05-16T09:47:35.775954,pending,debit_card,Port Deanbury,YE,, ,
+ORD-000385,174,2026-05-15T09:42:31.666282,pending,upi,North Ashleyburgh,SA,2638.66,SAVE10,
+ORD-000386,116,2026-05-09T08:25:07.113024,delivered,cod,Port Jessicaberg,JO,7493.38,SAVE10,2026-05-17
+ORD-000387,36,2026-05-22T10:35:08.758191,pending,credit_card,Flynnton,CR,168.97,FLAT50,
+ORD-000388,103,2026-05-20T00:34:54.552507,confirmed,upi,West Michael,KH,-100.0,SAVE10,
+ORD-000389,151,2026-05-11T20:24:56.419153,cancelled,upi,Hamiltonchester,MG,9178.41,SAVE10,
+ORD-000390,51,2026-04-28T02:24:05.171951,pending,net_banking,Vargasstad,BZ,8102.52,,
+ORD-000391,11,2026-05-14T19:10:33.206913,pending,net_banking,East Audreyshire,IE,-100.0,,
+ORD-000392,128,2026-05-12T22:03:00.447482,delivered,credit_card,South Joseph,TT,,FLAT50,2026-05-18
+ORD-000393,48,2026-05-02T23:29:52.494947,confirmed,upi,New Victoriafurt,CU,2834.55,SAVE10,
+ORD-000394,159,2026-05-20T08:14:46.948027,cancelled,cod,Nashbury,ES,,,
+ORD-000395,141,2026-05-04T05:12:44.659369,delivered,net_banking,East Josephshire,TJ,,,2026-05-07
+ORD-000396,52,2026-05-19T22:56:08.207064,delivered,cod,Port Christinemouth,TM,-100.0,SAVE10,2026-05-26
+ORD-000397,123,2026-05-15T04:13:30.630879,shipped,cod,West Emilymouth,ME,, ,
+ORD-000398,83,2026-04-30T00:45:33.534228,cancelled,net_banking,Mistytown,ID,2740.84,,
+ORD-000399,57,2026-05-14T21:50:03.404813,cancelled,credit_card,West Melissa,GT,,SAVE10,
+ORD-000400,136,2026-05-24T13:20:11.339279,delivered,upi,Lindabury,MR,7680.08,FLAT50,2026-05-26
+ORD-000401,169,2026-04-30T13:09:39.696623,confirmed,debit_card,East Miranda,KZ,-100.0,SAVE10,
+ORD-000402,148,2026-05-12T03:40:40.032200,confirmed,net_banking,Wilsonland,FI,3580.31,FLAT50,
+ORD-000403,152,2026-05-18T02:34:48.992536,confirmed,upi,Lake Brittanyfurt,CA,-100.0,,
+ORD-000404,8,2026-05-14T07:41:21.013926,cancelled,upi,Vargaston,CY,-100.0,FLAT50,
+ORD-000405,49,2026-05-08T07:45:51.689971,cancelled,net_banking,Port Paulberg,MY,5444.14,,
+ORD-000406,24,2026-05-20T18:25:37.719163,pending,credit_card,Howellberg,AG,2364.6,SAVE10,
+ORD-000407,123,2026-05-09T04:52:10.221306,cancelled,credit_card,Hollyland,BZ,-100.0,FLAT50,
+ORD-000408,88,2026-05-12T10:24:43.892717,confirmed,debit_card,Rollinsland,ML,,SAVE10,
+ORD-000409,38,2026-04-25T18:30:55.674010,pending,cod,Hubbardborough,PE,7061.73,SAVE10,
+ORD-000410,94,2026-05-14T04:22:56.419055,cancelled,credit_card,North Elizabethbury,AR,-100.0,,
+ORD-000411,26,2026-05-02T16:31:55.493688,cancelled,upi,New Michael,TW,3052.56,FLAT50,
+ORD-000412,164,2026-05-03T11:40:17.432528,delivered,net_banking,Lake Ruben,NZ,6509.34, ,2026-05-13
+ORD-000413,58,2026-05-03T00:53:47.940264,shipped,cod,New Ashley,PL,,,
+ORD-000414,33,2026-05-17T08:06:47.651415,shipped,debit_card,Port Destiny,KE,-100.0, ,
+ORD-000415,198,2026-05-10T16:46:42.733396,delivered,cod,Johnview,LY,-100.0,,2026-05-20
+ORD-000416,164,2026-05-24T01:35:18.519716,confirmed,cod,North Philip,DK,,FLAT50,
+ORD-000417,191,2026-05-15T13:07:02.736791,shipped,credit_card,North John,TT,,FLAT50,
+ORD-000418,182,2026-05-06T00:01:50.254840,pending,upi,Lake Brian,KW,,FLAT50,
+ORD-000419,178,2026-04-30T00:10:19.844745,confirmed,credit_card,West Michelle,KG,3537.29,SAVE10,
+ORD-000420,99,2026-05-17T03:24:12.588572,pending,net_banking,Valeriemouth,HR,7339.22,,
+ORD-000421,97,2026-05-20T03:28:38.132839,delivered,upi,Melissaview,TO,5482.94,,2026-05-30
+ORD-000422,42,2026-04-28T06:23:00.514171,confirmed,net_banking,Burkeview,MM,783.41,,
+ORD-000423,82,2026-05-19T11:39:12.438709,pending,upi,Robersonport,TD,9519.04,,
+ORD-000424,97,2026-05-21T16:08:18.729053,confirmed,debit_card,North Thomasbury,BI,-100.0,SAVE10,
+ORD-000425,153,2026-04-25T22:07:35.214629,shipped,cod,East Hannahfort,SV,-100.0,SAVE10,
+ORD-000426,168,2026-05-25T00:42:57.098901,delivered,debit_card,Michaelburgh,TN,,FLAT50,2026-05-26
+ORD-000427,85,2026-05-16T13:15:18.081491,pending,debit_card,Meadowsfort,BS,, ,
+ORD-000428,68,2026-05-05T21:42:43.217687,cancelled,upi,Evansburgh,TG,3009.14,SAVE10,
+ORD-000429,147,2026-05-22T03:30:59.282300,delivered,cod,South Sharonview,PS,8406.55,SAVE10,2026-05-28
+ORD-000430,110,2026-04-30T07:18:30.392261,pending,credit_card,Wilsonfurt,MK,-100.0, ,
+ORD-000431,52,2026-05-14T01:03:19.737284,delivered,credit_card,West Patricia,GY,306.07,,2026-05-16
+ORD-000432,30,2026-05-12T16:09:14.377787,delivered,upi,North William,NL,,,2026-05-17
+ORD-000433,165,2026-05-17T08:17:22.142141,pending,cod,Zacharyborough,DE,,,
+ORD-000434,48,2026-04-27T20:11:23.023371,shipped,net_banking,Christopherview,KH,,,
+ORD-000435,58,2026-04-26T09:21:10.407402,shipped,upi,Whitefurt,MG,5664.25,SAVE10,
+ORD-000436,172,2026-05-06T17:54:28.876894,pending,upi,South Lauren,DM,, ,
+ORD-000437,142,2026-05-02T18:57:02.676358,confirmed,credit_card,East Haley,SD,-100.0,,
+ORD-000438,176,2026-05-01T04:02:52.843093,cancelled,net_banking,East Saramouth,UG,5748.51,,
+ORD-000439,21,2026-05-24T15:42:25.493309,shipped,net_banking,Myersview,BO,-100.0,SAVE10,
+ORD-000440,147,2026-05-05T00:56:40.333259,cancelled,cod,Kimberlystad,PG,-100.0, ,
+ORD-000441,31,2026-05-11T10:06:01.475239,confirmed,net_banking,South Sandra,CN,1770.15,FLAT50,
+ORD-000442,33,2026-04-26T05:17:19.083668,confirmed,credit_card,West Leetown,TH,-100.0,,
+ORD-000443,161,2026-04-26T12:12:50.954076,confirmed,debit_card,Jacksonland,SZ,,,
+ORD-000444,23,2026-05-03T07:18:44.169691,pending,net_banking,East Rileyburgh,JP,-100.0,,
+ORD-000445,134,2026-05-03T08:51:54.917222,shipped,net_banking,Jessicaland,DJ,9175.76, ,
+ORD-000446,134,2026-05-03T16:33:43.735060,cancelled,net_banking,Hugheschester,MD,1169.56,FLAT50,
+ORD-000447,151,2026-05-13T16:46:58.064344,cancelled,cod,North Melissaview,ID,7595.86,SAVE10,
+ORD-000448,200,2026-04-28T22:02:10.369349,cancelled,credit_card,Ramirezmouth,CR,-100.0,,
+ORD-000449,68,2026-05-10T01:27:02.681329,delivered,net_banking,West Curtisfurt,IE,-100.0, ,2026-05-18
+ORD-000450,45,2026-05-07T06:13:39.879395,pending,upi,Lake Ashleyland,UG,-100.0, ,
+ORD-000451,10,2026-05-03T16:26:41.250525,delivered,net_banking,Port Pamelaside,UY,,FLAT50,2026-05-04
+ORD-000452,69,2026-05-06T05:41:12.317885,delivered,upi,Lake Tracyfurt,NI,,,2026-05-11
+ORD-000453,179,2026-04-28T18:34:53.091161,delivered,credit_card,Port Shaneport,PT,9726.34,FLAT50,2026-05-03
+ORD-000454,199,2026-04-30T22:17:03.018133,delivered,upi,Hammondbury,PA,, ,2026-05-02
+ORD-000455,114,2026-05-21T09:01:34.570639,confirmed,debit_card,Davisburgh,AG,,,
+ORD-000456,96,2026-04-27T22:15:16.768520,cancelled,credit_card,North Katie,LT,5176.93,SAVE10,
+ORD-000457,182,2026-04-30T11:25:51.871473,shipped,cod,Williamshire,SZ,-100.0, ,
+ORD-000458,45,2026-05-02T08:32:40.469574,pending,debit_card,South Cherylmouth,LV,8758.05,SAVE10,
+ORD-000459,9,2026-05-03T07:52:08.981757,confirmed,net_banking,Baileybury,CF,,FLAT50,
+ORD-000460,95,2026-05-22T13:11:32.818114,shipped,net_banking,Bensontown,UG,-100.0,SAVE10,
+ORD-000461,62,2026-05-21T20:48:12.811102,pending,upi,Sanchezberg,TG,,FLAT50,
+ORD-000462,151,2026-05-09T11:13:05.816819,delivered,cod,Brianside,KP,3530.11,,2026-05-11
+ORD-000463,8,2026-05-23T14:47:46.067638,shipped,net_banking,Lowerymouth,AT,-100.0,FLAT50,
+ORD-000464,166,2026-05-20T02:13:27.352184,confirmed,debit_card,East Ryan,RU,,,
+ORD-000465,6,2026-04-27T04:46:00.939446,cancelled,credit_card,West Maureenview,GY,4767.27,FLAT50,
+ORD-000466,3,2026-05-16T05:02:03.947851,cancelled,debit_card,North Vickie,VE,,,
+ORD-000467,97,2026-05-17T14:39:34.893137,delivered,upi,West Sarah,AO,4617.03,,2026-05-22
+ORD-000468,160,2026-05-16T18:09:13.603800,cancelled,net_banking,Amyborough,VN,5865.65, ,
+ORD-000469,144,2026-05-16T19:48:56.394218,shipped,cod,North Patricia,QA,,SAVE10,
+ORD-000470,17,2026-05-16T07:30:39.731589,delivered,upi,Rachelchester,CV,-100.0,,2026-05-21
+ORD-000471,168,2026-05-07T22:16:40.722084,shipped,upi,Welchburgh,LV,-100.0,FLAT50,
+ORD-000472,154,2026-05-08T14:49:49.349318,pending,net_banking,Maymouth,ES,-100.0,FLAT50,
+ORD-000473,168,2026-05-01T03:08:16.453612,pending,net_banking,East Veronica,PL,,,
+ORD-000474,100,2026-04-29T16:22:43.221435,delivered,credit_card,North Emily,GH,-100.0,FLAT50,2026-05-05
+ORD-000475,176,2026-05-04T15:25:07.630434,confirmed,cod,West Terrenceburgh,RW,,,
+ORD-000476,77,2026-05-04T05:19:36.334787,cancelled,debit_card,Sanchezchester,TW,-100.0,FLAT50,
+ORD-000477,25,2026-05-18T10:41:31.828584,shipped,net_banking,East Mary,PH,, ,
+ORD-000478,175,2026-04-30T01:51:36.159292,confirmed,upi,East Robin,CO,6561.62,,
+ORD-000479,191,2026-05-21T04:56:08.250792,confirmed,upi,North Andrewborough,BJ,,,
+ORD-000480,150,2026-05-08T23:01:36.080736,shipped,upi,Thompsonfort,BZ,4664.42,,
+ORD-000481,163,2026-05-01T19:52:10.205767,pending,cod,West Margaretton,PG,-100.0,SAVE10,
+ORD-000482,50,2026-04-26T08:56:34.616561,delivered,cod,Jonesstad,UG,-100.0,,2026-05-05
+ORD-000483,106,2026-04-26T16:14:48.071145,shipped,credit_card,Curtisbury,KH,8714.95,FLAT50,
+ORD-000484,88,2026-05-21T15:52:33.825508,confirmed,net_banking,Anthonystad,SM,,FLAT50,
+ORD-000485,184,2026-05-01T20:55:12.722216,shipped,debit_card,Jonathanfurt,AZ,,,
+ORD-000486,81,2026-05-05T10:49:13.019636,confirmed,credit_card,East Lisaport,SC,,FLAT50,
+ORD-000487,148,2026-05-11T18:02:58.734189,confirmed,debit_card,South Carla,FI,4921.29,FLAT50,
+ORD-000488,112,2026-05-12T10:35:39.680152,cancelled,net_banking,Natalieland,NZ,,,
+ORD-000489,10,2026-04-26T08:32:27.797746,pending,cod,East Randyview,SZ,,SAVE10,
+ORD-000490,194,2026-05-12T22:36:26.271555,shipped,cod,Campbellchester,KN,-100.0,SAVE10,
+ORD-000491,58,2026-05-20T13:02:31.501131,confirmed,upi,West Paula,PG,3155.32,,
+ORD-000492,151,2026-05-18T17:03:18.824918,cancelled,upi,East Jack,VC,1711.85,,
+ORD-000493,117,2026-05-24T00:32:46.987755,shipped,cod,Port Brittanyhaven,EG,,,
+ORD-000494,88,2026-05-17T11:36:10.355810,confirmed,net_banking,Parkerland,PG,3624.55,FLAT50,
+ORD-000495,5,2026-05-21T00:28:38.341986,delivered,debit_card,Port Victoria,EE,2282.0,FLAT50,2026-05-22
+ORD-000496,130,2026-05-16T12:40:54.917695,cancelled,debit_card,New Samuelberg,SD,-100.0,SAVE10,
+ORD-000497,164,2026-05-19T17:37:39.290698,delivered,upi,Chasemouth,AL,-100.0,SAVE10,2026-05-29
+ORD-000498,170,2026-05-23T14:21:55.365798,pending,credit_card,Charlotteton,GD,6553.0,SAVE10,
+ORD-000499,107,2026-05-20T05:54:29.872568,pending,net_banking,East Joelland,CL,-100.0,,
+ORD-000500,180,2026-04-26T18:35:41.993770,delivered,debit_card,Port Shawn,IN,-100.0,SAVE10,2026-05-01

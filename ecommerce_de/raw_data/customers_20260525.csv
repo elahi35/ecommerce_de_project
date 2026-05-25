@@ -1,0 +1,201 @@
+customer_id,first_name,last_name,email,phone,city,country,signup_date,is_premium,age,email_verified
+1,Anthony,Sweeney,dgarcia@example.net,(751)883-2166x3,Lesliestad,GB,2023-09-01,True,-5.0,no
+2,Kaitlin,Watkins,jerome24@example.com,001-889-221-609,Port Rachel,BT,2025-09-08,True,26.0,
+3,Timothy,Perez,samantha30@example.net,+1-575-443-2172,Port Theresa,VC,2024-10-24,True,200.0,yes
+4,David,Miller,camposmichael@example.org,992-778-4237x51,South Anna,LV,2024-11-10,True,,no
+5,Christina,Chase,brianvega@example.com,(770)547-0036x4,East Tammy,GW,2026-01-17,True,,
+6,Jacob,Webb,gfoster@example.com,236.521.2109x42,Colemantown,GT,2024-01-21,False,200.0,
+7,Veronica,Johnson,ygreen@example.org,(946)913-0025,Marissachester,DZ,2023-09-15,False,69.0,no
+8,Sheri,Pratt,clarence12@example.org,(287)891-3611,South Zacharyhaven,SY,2024-06-25,False,-5.0,no
+9,Bethany,Long,audreygray@example.org,801.468.4575x48,Sarahtown,FJ,2025-04-02,True,-5.0,yes
+10,Cynthia,Smith,nicolebarker@example.net,+1-784-514-1106,North Rebeccaton,MH,2025-02-25,True,42.0,YES
+11,Heather,Warner,tgarrett@example.com,(239)625-8317x4,Cynthiabury,IN,2024-09-02,False,-5.0,yes
+12,Lori,Wilson,elizabethbeltran@example.com,(798)865-3282x7,West Hollyburgh,IR,2024-06-19,False,52.0,No
+13,Heather,Frederick,lawsonsarah@example.net,(636)959-7636,South Aaron,SZ,2023-06-30,True,-5.0,
+14,Michael,Alexander,nmolina@example.com,268.753.5203x89,New Petermouth,GH,2023-12-09,False,,yes
+15,April,Davis,kelleyjames@example.com,9052531447,Georgestad,LA,2024-03-30,True,,YES
+16,Mary,Byrd,kristen43@example.com,398-428-2666x47,South Juanfort,MA,2024-03-28,True,32.0,No
+17,Jackie,Cole,lisawilliams@example.org,(576)526-0442x8,East Angela,BE,2026-03-31,False,-5.0,no
+18,Bryce,Gibbs,danajames@example.org,(674)811-4128,New Veronica,LK,2026-03-20,False,,YES
+19,Thomas,Peterson,nlopez@example.net,001-312-687-414,Port Justin,BS,2023-07-27,True,,
+20,Jessica,Mcguire,jramos@example.net,743-916-6397,West Michelle,DO,2026-03-07,True,200.0,No
+21,Jesse,Leach,shaun40@example.org,+1-219-603-8279,Gibsonborough,LA,2024-06-19,False,,YES
+22,Louis,Singleton,hannahjohnston@example.com,508-953-6808,Lake Sydney,BY,2025-08-05,True,32.0,YES
+23,Nathaniel,Lloyd,vmathis@example.com,394-638-6759x06,Jessicaburgh,SM,2024-01-04,False,35.0,no
+24,Jeffrey,Valenzuela,figueroamegan@example.net,(461)358-6765x6,Stevenside,MN,2024-04-29,False,200.0,No
+25,Anthony,Watts,stanleyabigail@example.net,+1-857-937-9490,Susanshire,CG,2023-10-25,False,-5.0,no
+26,Michael,Moreno,susanlevy@example.net,(680)718-0007,Port Wesley,KG,2023-06-08,True,-5.0,
+27,Richard,Robinson,ismall@example.net,(678)817-7222,Wrightville,FR,2025-02-08,False,200.0,YES
+28,Christopher,Garcia,cherylross@example.org,747-348-1337,New Tamaraville,CZ,2025-03-27,True,200.0,yes
+29,Alexis,Evans,owashington@example.net,(483)866-1874,Millershire,TJ,2025-05-04,True,,no
+30,Kendra,Carney,dustin95@example.org,614-885-8455x76,Youngshire,JM,2026-01-27,False,56.0,No
+31,Brenda,Miranda,laurasmith@example.com,001-785-946-862,South Jeremyfort,NR,2024-11-30,False,200.0,
+32,Eugene,Parker,thomas02@example.net,(697)264-3239,Sarahland,CG,2024-02-25,False,53.0,yes
+33,Timothy,Jordan,ryanyoder@example.net,490-209-5863,North Devin,MC,2024-04-29,False,-5.0,yes
+34,David,Robinson,michael92@example.org,001-404-453-946,South Derekburgh,JO,2023-07-17,False,,No
+35,Crystal,Mahoney,zgilbert@example.org,(479)395-7576x9,South Patriciabury,UY,2025-10-13,True,-5.0,
+36,Stephanie,Jones,reyeswendy@example.org,(422)796-9068x5,Lake Tylertown,MA,2026-01-27,True,50.0,YES
+37,Natasha,Marks,jamesturner@example.com,+1-871-863-5154,Allenstad,IS,2024-07-29,True,-5.0,no
+38,Kimberly,Griffith,ashleybarrett@example.org,001-821-998-971,Reyestown,PY,2025-12-13,True,-5.0,No
+39,Sheryl,Mcclain,zacharythomas@example.com,3726451433,Richardchester,PW,2024-08-22,True,-5.0,YES
+40,Charlene,Brown,dmendez@example.net,884-895-8563x15,Chavezborough,ES,2025-02-08,True,,
+41,Stephanie,Evans,markhatfield@example.com,381-251-4936x36,East William,CY,2024-01-22,True,200.0,yes
+42,Angela,Hernandez,brian43@example.org,437-487-1880,West Jonathan,SV,2023-12-09,True,200.0,
+43,Joseph,Silva,scampbell@example.com,767.422.4140x01,South Tiffany,KI,2025-08-19,True,200.0,no
+44,Jessica,Roman,cynthiagrimes@example.net,575-249-5162,Bowenberg,TT,2024-05-15,True,-5.0,No
+45,David,Mccarthy,lucas26@example.org,001-637-661-027,Rossstad,SI,2026-01-23,False,200.0,yes
+46,Jose,Spencer,matthewramirez@example.org,856.978.4748x86,East Alex,CV,2025-08-13,True,32.0,YES
+47,Alex,Christensen,nelsonjeffrey@example.org,(733)607-8359x6,East Courtneychester,PE,2025-12-08,True,,
+48,Jennifer,Molina,sydneycoffey@example.net,386-643-1934x31,South Jason,GN,2025-02-17,True,18.0,yes
+49,Kristen,Tyler,david93@example.org,933.519.0781,Toddborough,GD,2024-01-30,True,22.0,YES
+50,Kevin,Wallace,gordonbrandon@example.net,+1-332-459-2270,East Christinaland,MA,2023-08-08,True,,YES
+51,Theresa,Thompson,matthewedwards@example.com,433.378.3471x63,Port Luke,IN,2024-06-14,False,,
+52,Rachel,Patterson,aaronlopez@example.org,(930)852-3028x2,Port Michele,BB,2024-12-18,False,200.0,No
+53,Robert,Jones,kristin43@example.net,001-982-251-902,West Shaneton,ID,2023-07-11,True,24.0,No
+54,Scott,Bray,dvasquez@example.org,+1-389-881-9071,Barajasshire,NO,2025-05-07,False,200.0,No
+55,Alan,Hayes,aaguilar@example.com,+1-736-897-9161,Arnoldland,BG,2024-04-06,True,61.0,yes
+56,Michael,Willis,sandovalseth@example.com,683-477-5922x36,Lake Katrinashire,LS,2025-11-17,False,-5.0,yes
+57,Kevin,Buck,jessicarichards@example.net,627-203-7271,West Erikstad,LI,2026-04-02,True,,
+58,Diane,Wells,seanwalker@example.net,(305)344-4370x4,Jonathanstad,CD,2025-05-15,False,200.0,no
+59,Brenda,Alvarez,dhenry@example.com,(925)873-0355,Singhport,AM,2023-07-28,False,,yes
+60,Edward,Carter,gayclayton@example.net,446.464.2872,Lake Scottside,SG,2023-07-30,False,69.0,yes
+61,Andrea,Lawson,jose61@example.com,990.604.7607x78,North James,RW,2025-07-05,True,,no
+62,Tina,Blankenship,mosstammy@example.com,968-405-5469x04,Brewerport,LB,2024-01-05,False,200.0,no
+63,Joshua,Mason,qtucker@example.net,249-987-4930x35,New Claudia,ID,2025-08-07,False,,No
+64,Derrick,Raymond,michaellawrence@example.com,816.627.4232,Fergusontown,NG,2025-03-18,True,-5.0,No
+65,Emily,Meyer,bateslauren@example.org,(560)565-1795,East Candace,CY,2023-12-07,False,200.0,no
+66,Jeff,Bauer,qmiller@example.net,298.554.9873x90,Lake Joshuachester,CI,2024-03-05,True,,yes
+67,Barry,Jacobson,harrisvictoria@example.net,3619080396,Nobleview,DK,2023-06-10,True,-5.0,yes
+68,Daniel,Castillo,kellyruiz@example.net,339.600.0021x25,Terrychester,BH,2023-07-26,True,200.0,
+69,Jessica,Stewart,martin78@example.com,001-513-607-890,Port Markhaven,MY,2023-07-10,True,21.0,no
+70,Brooke,Smith,gwells@example.net,914.644.0344x90,Stephanieview,MM,2024-01-28,True,56.0,no
+71,Donna,Moore,mmorrison@example.net,610.246.8090x70,Port Mary,NZ,2024-01-20,False,,
+72,Miranda,Davis,teresa04@example.com,(200)917-5401x5,Nathanieltown,BR,2024-07-04,True,57.0,No
+73,Bianca,Avery,robin25@example.com,7638355920,New Kimberlyburgh,JM,2023-12-07,False,,YES
+74,David,Thomas,leetamara@example.net,+1-476-290-0516,Lake Jonathanland,BZ,2025-08-22,True,200.0,no
+75,Heather,Smith,mackwhitney@example.org,(802)767-1344x8,North Sarahshire,EG,2025-01-10,False,-5.0,yes
+76,Catherine,Bond,darlene46@example.net,758-834-5131,Lake Marvinton,VU,2024-08-25,True,47.0,yes
+77,Brent,Miller,grodriguez@example.net,781-263-3796,Joanside,ID,2023-07-12,True,-5.0,no
+78,Jennifer,West,lisa51@example.net,+1-663-403-5668,Oconnelltown,TL,2024-11-15,False,,YES
+79,Karen,Caldwell,sheliabeasley@example.com,001-455-370-024,Elizabethmouth,MM,2023-09-17,False,200.0,
+80,Christopher,Lawrence,wporter@example.net,230.857.4534,Robinsontown,CF,2026-01-01,False,57.0,
+81,Ann,Jones,fletchercandace@example.com,939.833.6090x85,Jessicastad,GB,2024-09-27,False,60.0,no
+82,Shelby,Butler,baileyjacob@example.org,956-702-6075,West Nicholas,MY,2024-06-23,False,25.0,
+83,Terrence,Webster,ocampos@example.net,(816)984-2758x0,East Robert,GH,2023-06-22,True,-5.0,
+84,Anthony,Williams,john92@example.org,001-961-707-323,North Jacquelineburgh,EC,2026-02-21,True,-5.0,no
+85,Christopher,Vasquez,shanebrennan@example.net,(780)828-8728x5,South Charles,CD,2024-07-23,False,200.0,YES
+86,Brandon,Jones,ethancampbell@example.net,(272)910-9902x4,North Pennyshire,ER,2024-10-14,True,200.0,YES
+87,Karen,Thornton,tmcguire@example.com,358-923-6345,West Alexa,GB,2025-06-11,True,-5.0,no
+88,Micheal,Barron,vanessa27@example.com,541.683.0608x38,Raymondtown,BE,2025-02-10,False,200.0,
+89,Stacey,Pham,michellekoch@example.com,596.718.9762x02,Jamesburgh,TG,2023-09-23,False,53.0,yes
+90,Andre,Savage,tiffany05@example.com,360-256-8268,North Darleneside,FM,2024-03-01,True,,
+91,Margaret,Schaefer,shannonscott@example.net,8182069835,Louisfurt,KG,2026-01-13,True,,No
+92,Diane,Ellis,robert02@example.org,355-573-3259,Charlesstad,SE,2025-09-02,True,-5.0,YES
+93,Thomas,Davis,ydean@example.net,(235)568-0354,Josephtown,SK,2025-12-11,True,,no
+94,Sandra,Mejia,bryanchristopher@example.net,001-815-419-958,East Wayneborough,MU,2024-05-26,True,200.0,
+95,Morgan,Wagner,brooke60@example.org,883.975.4474x18,South Ruth,MW,2025-06-21,True,,no
+96,Daniel,Miranda,odonnellsusan@example.org,(381)820-8030x3,New Jeffery,PS,2024-04-29,False,,YES
+97,David,Mcmahon,alexis81@example.com,9065202231,Grosschester,VC,2025-10-13,False,,YES
+98,Rebecca,Cole,garciabrian@example.net,905.279.6911,West Jeffreyview,IN,2024-04-27,True,68.0,No
+99,Justin,Turner,zporter@example.org,+1-546-223-5477,Jamesstad,VN,2024-01-30,True,,no
+100,Scott,Duran,jenniferjoseph@example.org,(815)402-0986,Brianberg,NI,2025-01-08,False,-5.0,no
+101,Roberto,Watkins,brandon95@example.org,+1-763-953-1504,South Zoeville,KZ,2025-05-04,True,,No
+102,Cheryl,Butler,hamiltonmichael@example.com,(368)799-7085x2,North Amanda,LB,2025-05-24,False,35.0,YES
+103,Jacqueline,Carter,jerryprice@example.org,001-837-492-674,Lake Amber,NE,2025-08-28,False,200.0,
+104,Judith,Casey,jonesrichard@example.org,458.953.4246x99,North Paulland,FJ,2025-05-02,False,19.0,YES
+105,Eric,Ortega,john69@example.org,897.485.1014,West Shawn,LS,2023-12-01,True,-5.0,yes
+106,Carolyn,Scott,ylarsen@example.org,972.759.6617,Hillhaven,IQ,2025-07-12,True,200.0,YES
+107,Michael,Holland,shannonchandler@example.net,+1-937-799-8716,Trevortown,NL,2025-03-15,False,45.0,No
+108,Paul,Savage,lawrencestephanie@example.net,486-231-0792x06,Judyburgh,SB,2023-10-01,True,34.0,No
+109,James,Clark,williamcruz@example.org,281-977-3543,Pearsonstad,TH,2024-07-01,True,,YES
+110,Jennifer,Yates,lauren38@example.net,(266)712-8562x3,Erinfort,FJ,2025-04-03,False,-5.0,
+111,Rachel,Hudson,shelby88@example.org,(509)488-8054x8,South Amberburgh,UA,2026-05-16,False,60.0,YES
+112,Gerald,King,destes@example.com,426-369-3015,Lisaland,BO,2024-12-10,False,200.0,YES
+113,Robert,Howell,sarahjones@example.com,6218729083,New Jenniferbury,GY,2025-01-26,False,-5.0,
+114,Kathryn,Rivera,mirandashelton@example.org,8565972240,Sanchezside,HN,2025-11-21,True,200.0,No
+115,Thomas,Short,james64@example.net,+1-543-900-8561,North Barry,HU,2024-02-14,True,-5.0,No
+116,William,Page,caindaniel@example.com,+1-631-704-5786,East Tylerchester,RU,2024-11-20,True,-5.0,no
+117,Jennifer,Baxter,kwhite@example.net,(416)908-2873x1,Mcmillanhaven,MN,2025-03-15,False,-5.0,No
+118,Brenda,Weiss,katelynlynn@example.com,925-873-3825,Lake Lindaton,BT,2024-12-28,False,,
+119,Paul,Parks,patelnathan@example.org,(451)548-1247x8,New Cynthia,AT,2024-12-02,False,,yes
+120,Michael,Hicks,prodriguez@example.org,001-388-898-112,Hernandezburgh,DK,2024-07-23,False,-5.0,yes
+121,Jon,Garrison,cnichols@example.net,(728)250-6231,Paulhaven,RO,2024-06-10,True,-5.0,no
+122,Meagan,Jones,wvillarreal@example.net,423.421.9209x15,Keithtown,LK,2026-05-16,True,27.0,yes
+123,Michael,Welch,josephbrown@example.com,6367575795,Jeremiahshire,NA,2023-10-08,True,48.0,No
+124,Aaron,Hart,williejones@example.org,385-868-2822x13,Port Stacey,MZ,2026-03-17,False,,No
+125,Matthew,Lopez,schultzmichael@example.org,958-253-5281x98,Markmouth,SE,2025-02-09,False,,no
+126,Timothy,Jacobs,jhutchinson@example.com,369.573.2616x64,New Michael,EC,2025-02-22,True,66.0,No
+127,Jeffrey,Hanson,annsmith@example.org,(523)730-4938,Longburgh,BI,2024-04-16,True,200.0,yes
+128,Melanie,Walker,richard21@example.com,+1-622-241-0250,Port Amandachester,MR,2025-06-29,True,200.0,no
+129,Don,Dean,david15@example.com,911.756.4274,East Jessicaview,CZ,2024-03-25,False,-5.0,No
+130,Lynn,Crawford,nicoleharper@example.net,353.936.3943,New Brian,SG,2023-09-20,False,200.0,no
+131,Matthew,Gomez,jrandall@example.org,+1-369-646-8042,New Shawnastad,JM,2023-11-03,False,-5.0,no
+132,Christopher,Jefferson,michaelleonard@example.net,001-333-498-240,Patrickland,MT,2026-04-24,False,200.0,no
+133,Steven,Rich,lcrosby@example.com,+1-667-404-7426,Whitehaven,CZ,2025-06-22,False,46.0,YES
+134,Karen,Miller,gthomas@example.com,883-257-0186x56,Laurenport,PW,2024-09-07,True,-5.0,YES
+135,Troy,Wilson,gloriagreer@example.com,812-329-4772,Duncanfort,MC,2024-04-19,True,,no
+136,Samantha,Reynolds,umccarthy@example.org,001-751-729-500,Hollyville,TT,2025-08-22,False,,no
+137,Paula,Sanchez,eriknguyen@example.com,410.807.0677x50,Tannermouth,AT,2025-02-02,True,200.0,YES
+138,Daniel,Lang,ashley48@example.com,001-205-664-510,New Michaelstad,MK,2025-08-04,False,44.0,no
+139,Eugene,Butler,lmitchell@example.org,(314)630-0686,New Thomas,DO,2026-02-18,False,42.0,
+140,Joshua,Walker,jacob15@example.org,001-200-967-709,Maryfort,HT,2025-12-14,False,48.0,YES
+141,Veronica,Boyle,katrina91@example.org,(965)876-3467x3,Elliotttown,BR,2025-07-26,False,200.0,No
+142,Michelle,Thompson,patricia80@example.org,+1-519-921-5999,East Tracy,ME,2025-07-21,True,,YES
+143,Diane,Young,julie76@example.com,211.718.8923x12,Wrightburgh,FJ,2023-06-02,False,49.0,No
+144,Shane,Curtis,kristina00@example.org,317-377-9647x88,Powellshire,AG,2023-10-01,False,200.0,no
+145,Joshua,Boyer,thompsonpaul@example.org,+1-474-681-6717,Port Benjaminfort,UY,2023-12-25,False,26.0,No
+146,Jennifer,Stark,qmitchell@example.net,863.664.3961x32,North Melanie,LS,2025-06-23,True,200.0,no
+147,John,Valdez,fernandowheeler@example.org,001-871-568-007,Lake Kimberly,LI,2025-12-21,False,29.0,YES
+148,Traci,Duran,jhall@example.com,8139260210,South Paulbury,RO,2025-09-02,False,,No
+149,Richard,Meyer,hernandezwilliam@example.org,673-548-8135x22,Reynoldstown,HN,2024-06-23,False,200.0,YES
+150,Crystal,Davis,geraldcervantes@example.com,7267727068,Port Jason,BI,2025-01-30,False,34.0,No
+151,Samuel,Soto,hmclaughlin@example.net,+1-888-906-7235,New Johnfurt,ZA,2026-05-03,True,65.0,YES
+152,Tracy,Gilbert,stevenskenneth@example.net,001-228-543-928,Donnaside,IQ,2024-12-27,True,59.0,yes
+153,Charlotte,Blankenship,waynemurray@example.net,+1-914-926-4456,Millermouth,LV,2026-03-18,True,,yes
+154,Diana,Reynolds,benjamin00@example.org,001-228-331-670,New Aaronfort,TV,2025-06-13,True,,No
+155,Meghan,Torres,mkelly@example.org,725-678-8306x27,Alexisbury,TW,2025-05-27,True,,No
+156,John,Stevenson,bradley07@example.com,001-660-260-777,South Brandon,GM,2025-03-30,False,-5.0,no
+157,Jacob,Scott,johnsonmatthew@example.com,2263969432,Port Thomasmouth,AG,2024-06-02,True,,YES
+158,Cody,Molina,alvarezjohn@example.net,418.407.8021x90,Gonzalezton,RW,2024-08-09,True,55.0,YES
+159,Lindsey,Peterson,ygonzalez@example.org,949.588.5947x79,Lake Sherry,NG,2024-02-24,False,,yes
+160,Daniel,Burton,victor90@example.net,670.897.5797x54,Jessicachester,UY,2025-08-17,True,-5.0,
+161,Carlos,Sullivan,ashley11@example.net,+1-664-586-2339,Beckymouth,BE,2026-01-11,True,68.0,YES
+162,Linda,Cruz,rkhan@example.com,721-801-4791,North Sandraton,HT,2023-07-01,False,-5.0,yes
+163,Brian,Lin,zbutler@example.net,001-578-592-361,East Dianeton,AT,2023-07-31,False,200.0,No
+164,Tristan,Alvarado,zadams@example.com,(689)836-6011x7,Shelbyberg,PL,2023-12-31,True,-5.0,No
+165,William,Smith,ryan27@example.com,001-451-377-210,Stacymouth,MU,2026-01-26,True,,
+166,Clayton,Marshall,baileyrichard@example.net,462-694-7529x14,Rebeccashire,MZ,2024-01-23,False,200.0,No
+167,Amanda,Brown,bellvanessa@example.net,(445)642-1788x5,East Adam,MN,2024-12-18,False,-5.0,YES
+168,Marisa,Jones,quinntracy@example.com,950.955.4843,Bakerbury,PY,2025-11-15,True,-5.0,No
+169,Stephanie,Greer,velezmackenzie@example.org,929.757.2979x20,East Briannachester,BE,2023-08-23,True,200.0,
+170,Tamara,Bradley,andersonjulie@example.com,994.319.7678x89,Hunterfort,AO,2024-08-06,False,39.0,No
+171,John,Kim,tiffanygibson@example.net,274.261.9195x34,Lake Paulshire,FR,2025-07-18,False,200.0,no
+172,Jesus,Jacobs,wernercourtney@example.org,804-480-1532x86,Terriside,NG,2025-02-10,False,-5.0,YES
+173,April,Ramsey,melissa52@example.net,815.976.1826,Kennethhaven,EC,2024-08-03,False,-5.0,
+174,Lisa,Schmidt,michael32@example.com,959-572-4186,Riddleview,AO,2023-07-02,True,,yes
+175,Christopher,Chandler,amybradley@example.net,371.400.9746,West Scottchester,VN,2025-08-30,True,200.0,No
+176,David,Lopez,wmcpherson@example.com,425.255.8920,South Michael,MX,2025-01-04,True,200.0,No
+177,Jerry,Jones,omoore@example.com,001-664-569-742,Josephmouth,PH,2025-03-25,False,68.0,yes
+178,Jeffrey,Taylor,kimberlymiller@example.net,592-409-0456x65,New Samuel,PS,2024-02-11,False,200.0,no
+179,Larry,Osborne,fduke@example.com,+1-318-706-4393,New Tina,GY,2025-05-05,False,-5.0,No
+180,Jane,Ochoa,walkermichele@example.org,(866)470-5042,Morenohaven,CI,2025-12-01,False,-5.0,YES
+181,Tammy,White,wilkinsonchristina@example.com,(936)760-6831x7,Carlsonside,MA,2025-12-18,False,-5.0,YES
+182,Tracy,Franklin,amandaowens@example.com,(960)755-3794,Lake John,SR,2024-11-05,True,,YES
+183,Linda,Soto,cassandrarose@example.net,600.562.3456,East Roger,ER,2023-06-09,True,,no
+184,Brandy,West,aaroncox@example.com,+1-440-950-3264,Sheilaburgh,NG,2023-10-19,True,200.0,YES
+185,Keith,Craig,djohnson@example.org,+1-839-529-2568,South Fernandoland,KE,2025-10-14,False,,YES
+186,Alejandro,Norman,sheenavelez@example.com,(622)486-9253,Robertview,SY,2023-11-26,True,,YES
+187,Crystal,Alvarado,jschultz@example.org,562-216-2373,Harrisonburgh,CV,2025-12-30,True,,YES
+188,Roger,Hall,erin81@example.com,001-576-519-560,Port Lauren,GD,2026-02-12,True,-5.0,no
+189,Kathleen,Hoover,kbass@example.org,843.977.6799x50,Blanchardfort,HR,2026-01-07,False,24.0,
+190,Sharon,Walker,jkelly@example.com,001-629-267-366,Elizabethmouth,LA,2025-06-15,False,200.0,No
+191,Jennifer,Pollard,zmay@example.com,+1-363-784-1089,Lake Justinchester,PE,2024-08-30,False,29.0,YES
+192,Anthony,Parker,garzastephanie@example.com,(781)647-6068x6,Jenniferborough,NE,2025-01-12,False,25.0,No
+193,Patrick,Juarez,zbarnett@example.net,735-520-4988x29,Lake Charlesside,YE,2025-03-13,False,22.0,no
+194,William,Moore,nwelch@example.net,375.928.2071,West Valerieburgh,BS,2024-07-01,True,-5.0,yes
+195,Ralph,Brown,michaelramsey@example.net,001-761-438-726,Jenniferstad,VC,2024-11-23,True,200.0,
+196,Paul,Jones,ymoran@example.com,001-553-307-572,Lopezhaven,BN,2025-10-05,True,200.0,No
+197,Earl,Rodriguez,william34@example.com,+1-224-513-7259,Freyshire,NA,2024-04-26,False,200.0,YES
+198,Lauren,Richardson,johnmooney@example.org,(845)918-1379x9,Lake Annahaven,HU,2025-05-15,True,57.0,no
+199,Arthur,Avila,adamsandrew@example.com,315.508.1015,Villarrealfort,LK,2025-02-13,True,34.0,no
+200,Martin,Leblanc,conleyvalerie@example.org,309.201.9341x51,Tonyabury,VN,2024-07-05,True,29.0,no
